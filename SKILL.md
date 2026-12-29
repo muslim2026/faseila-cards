@@ -1,6 +1,6 @@
 ---
 name: faseila-cards
-description: Produces one vertical 3:4 image: a Quran verse or a hadith set in Arabic script inside a calm photographic scene, with its source line (التخريج والمصدر), checked letter by letter before delivery. Use when asked for بطاقة آية، بطاقة حديث، بطاقة اقتباس، تصميم دعوي، بوستر آية، آية بخط المصحف، حديث بخط المصحف، صورة عمودية للنشر (منشور أو ستوري إسلامي)، دير ليا بطاقة آية، بغيت بوستر، صاوب ليا تصويرة؛ or a quote card, verse card, hadith card, ayah or ayat card, Islamic quote poster, Quran verse image, Islamic post or story. Not for explaining a verse or finding a hadith without an image.
+description: "Produces one vertical 3:4 image: a Quran verse or a hadith set in Arabic script inside a calm photographic scene, with its source line (التخريج والمصدر), checked letter by letter before delivery. Use when asked for بطاقة آية، بطاقة حديث، بطاقة اقتباس، تصميم دعوي، بوستر آية، آية بخط المصحف، حديث بخط المصحف، صورة عمودية للنشر (منشور أو ستوري إسلامي)، دير ليا بطاقة آية، بغيت بوستر، صاوب ليا تصويرة؛ or a quote card, verse card, hadith card, ayah or ayat card, Islamic quote poster, Quran verse image, Islamic post or story. Not for explaining a verse or finding a hadith without an image."
 ---
 
 # بطاقات فسيلة: بطاقة آية أو حديث بنسبة ٣:٤
