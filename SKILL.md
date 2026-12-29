@@ -1,14 +1,20 @@
 ---
 name: faseila-cards
-description: Produces 3:4 Arabic Islamic quote cards (a Quran verse or a hadith) by prompting an image model to render the Arabic text inside a photographic scene, then verifying every letter and repairing defects before delivery. Use when asked for a quote card, verse card, hadith card, Islamic quote poster, or «بطاقة آية» / «بطاقة حديث» / «تصميم دعوي». Covers choosing the symbolic object from the text's meaning, writing the prompt in eight fixed sections, the transcribe-then-verify loop, the ﷺ glyph library, the trace (تخريج) formats, and a separate post-generation compliance check.
+description: Produces one vertical 3:4 image: a Quran verse or a hadith set in Arabic script inside a calm photographic scene, with its source line (التخريج والمصدر), checked letter by letter before delivery. Use when asked for بطاقة آية، بطاقة حديث، بطاقة اقتباس، تصميم دعوي، بوستر آية، آية بخط المصحف، حديث بخط المصحف، صورة عمودية للنشر (منشور أو ستوري إسلامي)، دير ليا بطاقة آية، بغيت بوستر، صاوب ليا تصويرة؛ or a quote card, verse card, hadith card, ayah or ayat card, Islamic quote poster, Quran verse image, Islamic post or story. Not for explaining a verse or finding a hadith without an image.
 ---
 
-# بطاقات فسيلة — بطاقات اقتباس عربية ٣:٤
+# بطاقات فسيلة: بطاقة آية أو حديث بنسبة ٣:٤
 
 > **شرط التشغيل:** هذه المهارة يشغّلها قارئ للعربية **بالعين**، بلا OCR عربي. كل ضمانها في الحروف — الحركة على حرفها، النقطة في موضعها، الشدّة على لامها — يقوم على قراءة بتكبير ٧× في المقاس النهائي. لا يوجد في الحزمة محرّك تعرّف عربي، ولا يُدّعى أنه يوجد. من لا يقرأ العربية لا ينفّذ هذه المهارة، وليقل ذلك صريحًا لا أن يدّعي السلامة.
 
 
 ينتج بطاقة عمودية ١٠٨٠×١٤٤٠ تحمل آية أو حديثًا: مشهد فوتوغرافي هادئ، عنصر رمزي واحد في الثلث السفلي، والنص العربي في الأعلى بخط معاصر مع كشيدة. النموذج يرسم النص داخل الصورة، ثم يُقرأ النص من الصورة ويُفحص ويُصلح.
+
+## متى تُستعمل — ومتى لا
+
+تُستعمل حين يكون المطلوب **صورة واحدة** تحمل نصًّا عربيًا: آية أو حديث أو أثر، على بطاقة أو بوستر أو منشور. والطلب يصل بألفاظ كثيرة، وكلها تُقصد بها البطاقة نفسها: بطاقة آية · بطاقة حديث · بطاقة اقتباس · تصميم دعوي · بوستر آية · آية بخط المصحف · حديث بخط المصحف · منشور إسلامي · دير ليا بطاقة فيها آية · بغيت بوستر فيه حديث · quote card · verse card · hadith card · Islamic quote poster.
+
+لا تُستعمل لـ: تفسير آية أو شرح حديث **نصًّا** بلا صورة؛ البحث عن نص أو تخريج وحده؛ بطاقة بلا نص عربي؛ تعديل صورة قائمة لا تحمل آية ولا حديثًا. هذه تُقضى بلا هذه المهارة، ولا يُكتب لها برومبت توليد.
 
 ## الأدوات — مسمّاة
 
@@ -19,7 +25,7 @@ description: Produces 3:4 Arabic Islamic quote cards (a Quran verse or a hadith)
 | التركيب | `scripts/compose.py` (خط حقيقي) | ١٠٨٠×١٤٤٠ مباشرة | المسار B، أو تركيب ﷺ وشعار بعد التوليد |
 | القياس | `scripts/measure.py` | — | على الصورة، بمربّعين يحددهما القارئ |
 
-`image edit` **محاولة** كاملة: طلبُ تعديلٍ أعاد صورةً يُحسب في العدّ، وله عيوبه التي تُصنَّف كأي عيب.
+أداة تعديل الصور **محاولة** كاملة: طلبُ تعديلٍ أعاد صورةً يُحسب في العدّ، وله عيوبه التي تُصنَّف كأي عيب.
 
 ## قبل أن تبدأ
 
@@ -116,7 +122,7 @@ description: Produces 3:4 Arabic Islamic quote cards (a Quran verse or a hadith)
 
 **د. فحص الرمز ﷺ** إن استُعمل: في المقاس النهائي، غير مقطوع، غير ملتصق بالكلمة قبله، ولا يتداخل مع تشكيلها.
 
-**وحدة المحاولة:** طلب توليد واحد أعاد صورة (`image create` أو `image edit`). إخفاق الشبكة أو المهلة ليس محاولة.
+**وحدة المحاولة:** طلب توليد واحد أعاد صورة (مولّد الصور أو أداة تعديل الصور). إخفاق الشبكة أو المهلة ليس محاولة.
 **الحد:** ثلاث محاولات لكل نص. بعد الثالثة لا تُولّد: أعلن الفشل بصراحة (أي كلمة، أي صنف، كم محاولة) وانتقل إلى المسار B أو اطلب نصًّا آخر.
 
 **الوقت: لا وعد برقم.** البطاقة تحتاج توليدًا (نصف دقيقة عادة) وقراءتين مستقلتين بتكبير ٧× وقياسًا بمربّعين، فزمنها الحقيقي يعتمد على القارئ لا على السكربت. لا تُعلن ميزانية دقائق للعميل. القاعدة الوحيدة: **إعادات الشبكة والمهل ليست محاولات**، وإن تكررت المهلة مرتين فانتقل إلى المسار B وأعلن. ولا تُسلَّم بطاقة غير مفحوصة أبدًا؛ وإن سلمت بطاقة سليمة النص ناقصةَ القبول فبأرقامها الحقيقية وذكر العيب.
