@@ -1,0 +1,109 @@
+{
+ "card": "athar-tirmidhi-2646.jpg",
+ "route": "A",
+ "rasm": "imlaei",
+ "text_choice": {
+  "chosen_by": "agent",
+  "reason": "بطاقة تُظهر قسم الأثر: نصٌّ في طلب العلم، ومخرجه بلفظ «أخرجه» لا «رواه»، وفيه شطر من حديث طويل.",
+  "user_text": null
+ },
+ "source": {
+  "primary_url": "https://dorar.net/hadith/search?q=من سلك طريقا يلتمس",
+  "primary_kind": "dorar",
+  "primary_quote": "صحيح الترمذي ٢٦٤٦ — الراوي أبو هريرة — خلاصة حكم المحدث: صحيح — التخريج: أخرجه الترمذي (2646) باختلاف يسير، وأخرجه مسلم (2699) مطولاً",
+  "second_url": "https://sunnah.com/muslim:2699",
+  "second_note": "كتاب الذكر والدعاء والتوبة والاستغفار ٤٨، باب فضل الاجتماع على تلاوة القرآن وعلى الذكر ١١",
+  "fetched_at": "2026-12-28T22:52:00Z"
+ },
+ "text": {
+  "attribution": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+  "lines": [
+   "مَنْ سَلَكَ طَرِيقًا",
+   "يَلْتَمِسُ فِيهِ عِلْمًا",
+   "سَهَّلَ اللهُ لَهُ",
+   "طَرِيقًا إِلَى الْجَنَّةِ"
+  ],
+  "trace": "أَخْرَجَهُ التِّرْمِذِيُّ ٢٦٤٦",
+  "partial": true
+ },
+ "attempts": 2,
+ "attempt_log": [
+  {
+   "n": 1,
+   "defects": [
+    "آخر سطر نص عند ٦٦.٩٪ من الارتفاع",
+    "الفراغ بين آخر سطر والعنصر ٢.١٪"
+   ],
+   "action": "أُعيد التوليد بجملتي إصلاح تسمّيان العيب والرقم",
+   "file": "examples/athar/attempt1-tirmidhi-2646.jpg"
+  },
+  {
+   "n": 2,
+   "defects": [],
+   "action": "سُلّمت"
+  }
+ ],
+ "checks": {
+  "transcript": "transcripts/athar-tirmidhi-2646.txt",
+  "transcribe_check": "pass",
+  "measure": {
+   "text_bottom_pct": 60.0,
+   "caption_at_390": 25.6,
+   "contrast_min": 16.89,
+   "gap_to_object_pct": 8.0
+  },
+  "compliance": "pass",
+  "trace_fields": "pass",
+  "visual_final_size": "pass",
+  "accent_check": "pass | fail"
+ },
+ "boxes": {
+  "text": [
+   0.13,
+   0.05,
+   0.87,
+   0.583
+  ],
+  "caption": [
+   0.22,
+   0.535,
+   0.78,
+   0.578
+  ],
+  "object_top": 0.647,
+  "object_bottom": 0.92
+ },
+ "trace_check": {
+  "expected_file": "transcripts/source-athar-tirmidhi-2646.trace.txt",
+  "observed_file": "transcripts/athar-tirmidhi-2646.trace.txt",
+  "muwqaf": "no",
+  "verdict": "pass"
+ },
+ "emphasis": {
+  "device": "colour",
+  "word": "<الكلمة المؤكَّدة>",
+  "field": "dark | light",
+  "colour": "gold",
+  "gold_hex": "<#c9a227 على حقل داكن / #8a6a1f على حقل فاتح>",
+  "accent_vs_field_edge": null,
+  "accent_vs_field_median": null,
+  "body_vs_field": null,
+  "accent_minus_body_dl": null,
+  "threshold": "حقل داكن: ٤.٥ · حقل فاتح: ٣.٠ على أغمق عُشر · والفرق عن حبر النص ≥ ٠.١٠",
+  "note": "العتبة دالة في الحجم لا في اللون. accent_check.py يملأ هذه الأرقام."
+ },
+ "primary_kind": "sunnah | dorar | quran | shams | islamweb",
+ "primary_kind_allowed": [
+  "sunnah",
+  "dorar",
+  "quran",
+  "shams",
+  "islamweb"
+ ],
+ "isnad": {
+  "chain": "<سلسلة الإسناد إن ذكرها المصدر، وإلا null>",
+  "rawi": "<الراوي الأعلى>",
+  "muhaddith": "<من حكم، ومن أي مصدر>",
+  "note": "الحكم لا يُخترع؛ إن لم يذكره المصدر يُكتب null ويُذكر ذلك في البطاقة أو يُترك"
+ }
+}

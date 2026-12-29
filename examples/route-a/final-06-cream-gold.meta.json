@@ -1,0 +1,95 @@
+{
+ "card": "final-06-cream-gold.jpg",
+ "route": "A",
+ "rasm": "imlaei",
+ "text": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+ "source": {
+  "primary_url": "https://sunnah.com/bukhari:6018",
+  "grade_giver": "البخاري (متن الصحيح)",
+  "second": null
+ },
+ "text_choice": {
+  "chosen_by": "user",
+  "reason": "من نصوص المجموعة التي أقرّها عثمان.",
+  "user_text": null
+ },
+ "emphasis": {
+  "device": "colour",
+  "word": "خَيْرًا",
+  "field": "light",
+  "colour": "antique gold",
+  "gold_hex": "#8a6a1f",
+  "accent_vs_field_median": 3.89,
+  "accent_vs_field_edge": 4.65,
+  "body_vs_field": 14.23,
+  "accent_minus_body_dl": 0.141,
+  "accent_vs_body": 3.67,
+  "threshold": "حقل فاتح: ≥ ٣.٠ على أغمق عُشر؛ والفرق عن حبر النص ≥ ٠.١٠؛ والتوكيد أفتح من الحبر",
+  "note": "أول بطاقة تجمع الشرطين: مرّت بالرقم وظهرت للعين"
+ },
+ "attempts": 2,
+ "attempt_log": [
+  {
+   "n": 1,
+   "defects": [
+    "التخريج بلا أقواس (القاعدة تغيّرت: الأقواس لازمة)",
+    "الفراغ بين التخريج والكتاب ٢.٦٪ (دون ٤٪)"
+   ],
+   "action": "أُعيد التوليد بقوسين ونسب صريحة"
+  },
+  {
+   "n": 2,
+   "defects": [],
+   "action": "سُلّمت"
+  }
+ ],
+ "boxes": {
+  "text": [
+   0.14,
+   0.155,
+   0.86,
+   0.594
+  ],
+  "caption": [
+   0.35,
+   0.634,
+   0.65,
+   0.67
+  ],
+  "object_top": 0.729,
+  "object_bottom": 0.974,
+  "measure_method": "hand and --auto-text agree on the block: 16.2-59.3% (hand) vs 6.0-59.3% (auto, which also picks up the top glow); the caption differs because the hand box covers the whole line with its diacritics (26.7px at 390) and the auto box measures the ink band alone (17.8px at 390). Both clear 13px; the number recorded above is the hand box."
+ },
+ "checks": {
+  "reads": [
+   "transcripts/final-06-cream-gold.read1.txt",
+   "transcripts/final-06-cream-gold.read2.txt"
+  ],
+  "read_guard": "pass",
+  "measure": {
+   "text_top_pct": 16.2,
+   "text_bottom_pct": 59.3,
+   "caption_at_390": 26.7,
+   "text_contrast": 13.06,
+   "caption_contrast": 13.18,
+   "side_margins": [
+    21.0,
+    20.1
+   ],
+   "gap_caption_to_object_pct": 6.0
+  },
+  "accent_check": "pass",
+  "compliance": "pass",
+  "visual_final_size": "pass",
+  "brackets": "present"
+ },
+ "known_gap": null,
+ "supporting_element": {
+  "what": "قلم ريشة",
+  "height_pct": 9.7,
+  "top_pct": 75.3,
+  "bottom_pct": 84.9,
+  "rule": "مساند واحد ≤ ١٢٪ من الارتفاع، في الثلث السفلي، خارج عمود النص",
+  "pass": true
+ }
+}

@@ -1,0 +1,56 @@
+READ — final-08-ayah-2-152.jpg (br4 regeneration)
+method: crops at 7x across four horizontal slices per line, plus 10x and 14x on «نِي» and on the citation.
+image: /downloads/ayah-2-152-complete-br4.png (1086x1448) -> 1080x1440
+
+line 1  فَاذْكُرُونِي
+  ف  fatha            ✓
+  ا  bare alif        ✓ (no hamza above)
+  ذ  damma + dot      ✓
+  ك  damma            ✓
+  ر  damma            ✓
+  و  damma, no sukun  ✓
+  ن  kasra + dot      ✓  (14x: slanted stroke below the bowl)
+  ي  two dots below, tail to the left  ✓
+  read: فَاذْكُرُونِي — correct
+
+line 2  أَذْكُرْكُمْ  (gold)
+  أ  hamza above + fatha   ✓
+  ذ  damma + dot           ✓
+  ك  damma                 ✓
+  ر  damma + sukun         ✓
+  ك  damma                 ✓
+  م  damma                 ✓
+  read: أَذْكُرْكُمْ — correct
+
+line 3  وَاشْكُرُوا لِي
+  و  fatha            ✓
+  ا  bare alif        ✓  (10x: no stray hamza)
+  ش  fatha + three dots above  ✓
+  ك  damma            ✓
+  ر  damma            ✓
+  و  damma, no sukun  ✓
+  ا  bare alif        ✓
+  ل  kasra            ✓
+  ي  two dots below   ✓
+  read: وَاشْكُرُوا لِي — correct
+
+line 4  وَلَا تَكْفُرُونِ
+  و  fatha            ✓
+  ل  fatha            ✓
+  ا  bare alif        ✓
+  ت  fatha + two dots above  ✓
+  ك  fatha            ✓
+  ف  sukun            ✓
+  ر  damma            ✓
+  و  damma            ✓
+  ن  kasra            ✓
+  read: وَلَا تَكْفُرُونِ — correct
+
+citation  [سُورَةُ الْبَقَرَةِ: ١٥٢]
+  سُورَةُ   damma on س, sukun on و, fatha on ر, damma on ة  ✓
+  الْبَقَرَةِ  fatha on ب, fatha on ق, kasra on ر, damma on ة  ✓
+  ١٥٢       digits 1 5 2  ✓
+  no «مِنْ» — the verse is complete  ✓
+
+stray marks: none found on any bare alif, and no detached mark floating off its letter.
+verdict: PASS

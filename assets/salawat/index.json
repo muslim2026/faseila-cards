@@ -1,0 +1,112 @@
+{
+ "glyphs": [
+  {
+   "file": "amiri.png",
+   "font": "Amiri",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    468,
+    428
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "amiri-bold.png",
+   "font": "Amiri Bold",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    468,
+    428
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "scheherazade.png",
+   "font": "Scheherazade",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    559,
+    527
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "scheherazade-bold.png",
+   "font": "Scheherazade Bold",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    620,
+    620
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "lateef.png",
+   "font": "Lateef",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    523,
+    495
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "noto-naskh.png",
+   "font": "Noto Naskh",
+   "family_ar": "نسخي",
+   "family": "naskh",
+   "license": "OFL",
+   "size": [
+    527,
+    464
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "noto-nastaliq.png",
+   "font": "Noto Nastaliq",
+   "family_ar": "نستعليق",
+   "family": "nastaliq",
+   "license": "OFL",
+   "size": [
+    1074,
+    1317
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "gulzar.png",
+   "font": "Gulzar",
+   "family_ar": "نستعليق",
+   "family": "nastaliq",
+   "license": "OFL",
+   "size": [
+    683,
+    703
+   ],
+   "mode": "RGBA"
+  },
+  {
+   "file": "noto-sans-arabic.png",
+   "font": "Noto Sans Arabic",
+   "family_ar": "حديث",
+   "family": "modern",
+   "license": "OFL",
+   "size": [
+    482,
+    402
+   ],
+   "mode": "RGBA"
+  }
+ ]
+}

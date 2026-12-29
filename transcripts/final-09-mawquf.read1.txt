@@ -1,0 +1,10 @@
+# written_from=image
+# image=examples/route-a/final-09-athar-mawquf-bukhari-127.jpg
+# sha256=ac1efc31f4d969695ce62579a813586586f883706c04be4625b87a57f3c75694
+# read_at=2026-12-28T23:35:00Z
+# zoom=8
+# crops=/workspace/r1_attr.png,/workspace/r1_l1R.png,/workspace/r1_l1L.png,/workspace/r1_l2R.png,/workspace/r1_l2L.png,/workspace/r1_cit.png
+# rasm=imlaei
+# independent=yes
+حَدِّثُوا النَّاسَ بِمَا يَعْرِفُونَ
+أَتُحِبُّونَ أَنْ يُكَذَّبَ اللهُ وَرَسُولُهُ؟

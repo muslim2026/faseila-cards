@@ -1,0 +1,74 @@
+# note: the crimson box below is RETIRED. Emphasis is now one device only: the word in dark gold, no box.
+# kept as the record of what was actually sent.
+# note: the delivered card used the glyph; the rule is now the spelled-out salutation
+# TEXT-ONLY IMAGE GENERATION — MINIMALIST ARABIC EDITORIAL DESIGN
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a refined portrait 3:4 Arabic Islamic quotation poster with a warm parchment aesthetic.
+
+## BACKGROUND
+
+A very light warm ivory background with a subtle handmade paper texture and a soft vignette. Bright, clean, spacious and elegant. No scenery.
+
+## TYPOGRAPHY
+
+Near the upper center, place this attribution:
+
+"قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+
+Use elegant thin Arabic lettering in warm brown, medium-small size, generous spacing, clean and restrained.
+
+Below it, create four large centered lines:
+
+"مَنْ كَانَ يُؤْمِنُ بِاللهِ"
+
+"وَالْيَوْمِ الآخِرِ"
+
+"فَلْيَقُلْ خَيْرًا"
+
+"أَوْ لِيَصْمُتْ"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering. The lettering must have individually shaped connected strokes, not generic typed Arabic. Introduce deliberate horizontal elongations (kashida), extended connecting ligatures, and controlled differences in letter proportions. Do not apply uniform mechanical stretching.
+
+Place the word "خَيْرًا" inside a flat deep-crimson rectangle, with the word itself in warm ivory, so the letters rise slightly above and below the rectangle. The rest of the text is deep warm brown.
+
+Preserve every Arabic letter connection and every diacritic exactly as written: the sukun, fatha, damma, kasra, shadda and madd marks must sit on their own letters. Do not drop the diacritics.
+
+## LOWER OBJECT — CLOSED BOOK
+
+At the bottom of the frame, place a realistic closed leather-bound book in three-quarter perspective with a slim brass pen resting diagonally on top of it and one small dried leaf beside it. Soft top-left daylight, long gentle shadow, matte textures. The book may be cropped by the lower edge. No hands, no people.
+
+## SOURCE
+
+Place the exact source citation below the main quotation and above the book:
+
+"[رَوَاهُ الْبُخَارِيُّ ٦٠١٨]"
+
+Use small refined brown Arabic lettering, centered.
+
+
+## COLOR PALETTE
+
+Warm ivory, cream, chocolate brown, deep crimson, muted gold.
+
+## COMPOSITION
+
+The upper two thirds are reserved for typography. The book sits in the lower third. Generous negative space, no crowding. The typography is dominant; the closed book with the pen supplies the single metaphor of speech withheld.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate, or add text. Create bespoke Arabic calligraphic letterforms with deliberate kashida extensions. Do not reduce the typography to ordinary compact font glyphs. No additional decorations, frames, borders, or watermarks.
+
+## CORRECTIONS FROM THE PREVIOUS ATTEMPT
+
+This is a corrected regeneration. The previous attempt had four defects; fix every one of them:
+
+1. The crimson highlight box must fully contain the word "خَيْرًا" with even padding on all four sides. No part of any letter may be clipped by the box edge.
+2. In the second line, the hamza above the alef in "الآخِرِ" must be a single solid mark resting on the alif, not broken, floating or doubled.
+3. Keep one consistent optical size across all four lines. Harakat must sit evenly close to their letters, not drift upward.
+4. The source citation "[رَوَاهُ الْبُخَارِيُّ ٦٠١٨]" must sit on the plain parchment field, well above the book, with clear space around it.

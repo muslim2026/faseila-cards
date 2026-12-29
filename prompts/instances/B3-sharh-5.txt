@@ -1,0 +1,59 @@
+# TEXT-ONLY IMAGE GENERATION — CINEMATIC LANDSCAPE METAPHOR
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a sophisticated, cinematic Arabic Islamic quotation poster in portrait 3:4 format.
+
+## BACKGROUND AND ATMOSPHERE
+
+A narrow slot canyon seen from inside. Dark layered sandstone walls frame the left and right edges only, in cool blue shadow. A thin vertical blade of warm dawn light glows at the far end, about two thirds down the frame, with fine dust haze in the beam. The top third of the frame is an even, nearly black upper wall in shadow, smooth and unbroken, with no rock detail: a large clean dark area reserved for typography. Cinematic, still, quiet.
+
+## ARABIC TYPOGRAPHY — UPPER SECTION
+
+In that dark upper area, place two large centered lines:
+
+"فَإِنَّ مَعَ الْعُسْرِ"
+
+"يُسْرًا"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering. The lettering must have individually shaped connected strokes, not generic typed Arabic. Introduce deliberate horizontal elongations (kashida) and extended connecting ligatures. Do not apply uniform mechanical stretching.
+
+Place the word "يُسْرًا" inside a flat horizontal pale-cream rectangle, with the word itself in deep charcoal-brown, so the letters rise slightly above and below the rectangle.
+
+Preserve every Arabic letter connection and every diacritic exactly as written: the shadda, fatha, damma, kasra and tanwin marks must sit on their own letters. Do not drop the diacritics.
+
+## CENTRAL VISUAL OBJECT — THE BLADE OF LIGHT
+
+The blade of warm dawn light at the end of the canyon is the only bright element. Keep it narrow and vertical, with the dark walls holding most of the frame. No figures, no sky, no vegetation.
+
+## SOURCE
+
+Place the exact source citation below the two lines:
+
+"[سُورَةُ الشَّرْحِ: ٥]"
+
+Use small refined pale-sand Arabic lettering, centered.
+
+
+## COLOR PALETTE
+
+Near-black blue, cool slate gray, warm dawn gold, pale sand, and cream.
+
+## COMPOSITION
+
+The upper third is reserved for typography. The canyon and the light occupy the lower two thirds. Generous negative space, no crowding. The typography is dominant; the blade of light supplies the single metaphor of ease after hardship.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate, or add text. Create bespoke Arabic calligraphic letterforms with deliberate kashida extensions. Do not reduce the typography to ordinary compact font glyphs. No additional decorations, frames, borders, or watermarks.
+
+## CORRECTIONS FROM THE PREVIOUS ATTEMPT
+
+This is a corrected regeneration. The previous attempt had two defects; fix both:
+
+1. The cream highlight box was far too large and the word inside it floated off-centre. The box must hug the word "يُسْرًا" with even padding on all four sides, and the word must sit centred inside it.
+2. The source citation "[سُورَةُ الشَّرْحِ: ٥]" was placed over the bright canyon light and became unreadable. Place it on the dark rock field above the light, with clear space around it.

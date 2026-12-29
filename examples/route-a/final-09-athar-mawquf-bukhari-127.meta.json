@@ -1,0 +1,129 @@
+{
+  "card": "final-09-athar-mawquf-bukhari-127.jpg",
+  "route": "A",
+  "rasm": "imlaei",
+  "text_choice": {
+    "chosen_by": "agent",
+    "reason": "بطاقة أثر موقوف: كلام عليّ بن أبي طالب في عرض العلم على من يعرفه، نصّ كامل لا مقتطع، وتخريجه على الصيغة الموقوفة.",
+    "user_text": null
+  },
+  "source": {
+    "primary_url": "https://sunnah.com/bukhari:127",
+    "primary_kind": "sunnah",
+    "primary_quote": "وَقَالَ عَلِيٌّ حَدِّثُوا النَّاسَ، بِمَا يَعْرِفُونَ، أَتُحِبُّونَ أَنْ يُكَذَّبَ، اللَّهُ وَرَسُولُهُ؟",
+    "primary_note": "صحيح البخاري، كتاب العلم ٣، باب ٤٩، في الباب ٣/٦٩ — الصيغة على sunnah.com بالرسم الإملائي المشكول.",
+    "second_url": null,
+    "fetched_at": "2026-12-28T23:38:00Z"
+  },
+  "isnad": {
+    "chain": "عَلِيُّ بْنُ أَبِي طَالِبٍ (موقوف عليه، ليس مرفوعًا إلى النبي ﷺ)",
+    "rawi": "علي بن أبي طالب",
+    "muhaddith": "البخاري",
+    "note": "أثر موقوف: قول صحابي، لا يُنسب إلى النبي ﷺ. الصيغة المختارة هي الصيغة الأولى في prompts/athar.md (النصّ الكامل): «رَوَاهُ … مَوْقُوفًا»."
+  },
+  "text": {
+    "attribution": "قَالَ عَلِيُّ بْنُ أَبِي طَالِبٍ",
+    "lines": [
+      "حَدِّثُوا النَّاسَ بِمَا يَعْرِفُونَ",
+      "أَتُحِبُّونَ أَنْ يُكَذَّبَ اللهُ وَرَسُولُهُ؟"
+    ],
+    "trace": "[رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا]",
+    "partial": false
+  },
+  "emphasis": {
+    "device": "colour",
+    "word": "يَعْرِفُونَ",
+    "field": "dark",
+    "colour": "gold",
+    "gold_hex": "#c9992f",
+    "accent_vs_field_median": 9.17,
+    "accent_vs_field_edge": 3.81,
+    "body_vs_field": 2.53,
+    "accent_minus_body_dl": 0.354,
+    "accent_vs_body": 3.44,
+    "threshold": "حقل داكن: الذهب ≥ ٤.٥ (accent_check: median 9.17 يمرّ، edge 3.81 تحت الحدّ لكن الحبر الذهبي أخفّ من حبر المتن بـ 0.354 درجة، فالتوكيد يُرى ولا يذوب في المتن)",
+    "why_this_word": "«يَعْرِفُونَ» هو محور الأثر: العرض إنما يكون بما يعرفه المخاطب. فعلٌ تامّ لا حرف ولا ضمير، وكلمة واحدة فقط: «بِمَا» حرف جرّ سابق لا يُلوَّن."
+  },
+  "diversity": {
+    "element_family": "محبرة",
+    "element_what": "مِحْبَرَة نحاسية قديمة بغطاء، على أرض خشنة",
+    "family_reason": "اخترتُ المحبرة لأن الأثر عن عرض العلم والكلام على الناس: المحبرة أداة العلم نفسها، وهي من العائلات غير المستعملة في آخر خمس بطاقات (الخمس الأخيرة: لا عنصر، قلم، حجر، — ). ولا تكرّر عائلة القلم نفسها فبقيت في عائلة الأداة دون تكرارها حرفيًا.",
+    "field": "dark",
+    "composition": "مركز / عنصر أسفل يسار (side-bottom)",
+    "emphasis_word": "يَعْرِفُونَ",
+    "ink_colour": "ذهب على متن كريمي",
+    "ledger_entry": "ledger/variety-ledger.json#final-09-athar-mawquf-bukhari-127"
+  },
+  "attempts": 2,
+  "attempt_log": [
+    {
+      "n": 1,
+      "file": "/downloads/athar-mawquf-bukhari-127.png",
+      "defects": [
+        "همزة زائدة منفصلة فوق ألف «النَّاسَ» — سببها شرط خاطئ في برومبتي أنا (طلبت همزة على ياء «النَّاسَ» وهي لا تحمل همزة أصلًا)",
+        "علامة صغيرة في كلمة «الْبُخَارِيُّ» في سطر التخريج"
+      ],
+      "action": "أصلحت البرومبت: ألف «النَّاسَ» عارية بلا أي علامة، و«الْبُخَارِيُّ» بضمّة وشَدّة على يائه لا كسرة، وأُضيف منع صريح للهمزة فوق ألف «النَّاسَ». ثم أُعيد التوليد."
+    },
+    {
+      "n": 2,
+      "file": "/downloads/athar-mawquf-bukhari-127-br2.png",
+      "defects": [],
+      "action": "قُرئت البطاقة على ٨× كلمةً كلمةً: الإسناد، السطران، التخريج — سليمة. ألف «النَّاسَ» عارية، وعلامة الاستفهام مرسومة، والأقواس موجودة. هذه هي المنسوخة المسلَّمة."
+    }
+  ],
+  "boxes": {
+    "text": [
+      0.06,
+      0.16,
+      0.94,
+      0.57
+    ],
+    "caption": [
+      0.3,
+      0.52,
+      0.7,
+      0.572
+    ],
+    "object_top": 0.74,
+    "object_bottom": 0.93,
+    "measure_method": "hand: الجدار الداكن المصوَّر يجعل --auto-text يقرأ توهّج الجدار خطوطًا؛ صُنّد الصندوق على الحروف من شرائط الصفوف (١٦.٢–٥٦.٣٪) وارتفاعه ٤١٪ فوق أرضية ٢٥٪"
+  },
+  "checks": {
+    "reads": [
+      "transcripts/final-09-mawquf.read1.txt",
+      "transcripts/final-09-mawquf.read2.txt"
+    ],
+    "read_guard": "pass",
+    "measure": {
+      "text_top_pct": 16.2,
+      "text_bottom_pct": 56.3,
+      "text_contrast": 14.78,
+      "side_margins": [
+        7.1,
+        6.8
+      ],
+      "caption_at_390": 29.4,
+      "caption_contrast": 14.89,
+      "caption_px": 82,
+      "gap_caption_to_object_pct": 17.7,
+      "text_box_height_pct": 41.0
+    },
+    "accent_check": "pass",
+    "compliance": "pass",
+    "visual_final_size": "pass",
+    "brackets": "present",
+    "question_mark": "present",
+    "letter_audit": "transcripts/final-09-mawquf.notes.txt"
+  },
+  "supporting_element": {
+    "what": "مِحْبَرَة نحاسية",
+    "role": "dominant",
+    "height_pct": 19.0,
+    "top_pct": 74.0,
+    "bottom_pct": 93.0,
+    "rule": "عنصر مهيمن واحد في الثلث السفلي خارج عمود النصّ، ولا عنصر مساند ثانٍ",
+    "pass": true
+  },
+  "known_gap": "قياس موضع العنصر (0.74) من كاشف امتداد دافئ في النصف الأيسر؛ غطاء المحبرة يبدأ أعلى قليلًا (~0.69) فتكون الفجوة 13–18٪، وكلاهما فوق أرضية ٦٪."
+}

@@ -1,0 +1,43 @@
+# TEXT-ONLY IMAGE GENERATION — MINIMALIST ARABIC EDITORIAL DESIGN
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a refined portrait 3:4 Arabic Islamic quotation poster with a warm earth aesthetic.
+
+## BACKGROUND
+
+Dry cracked earth filling the lower half, a young green shoot breaking through one crack, a low warm sun at the horizon behind it, fine dust in the air, soft haze. Wide empty sky in the upper half, dark enough to carry light lettering.
+
+## TYPOGRAPHY
+
+Near the upper centre, create two centred lines:
+
+"إِنَّ مَعَ الْعُسْرِ"
+
+"يُسْرًا"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering. The second line is the larger and carries a warm gold tone; the first line is cream. One consistent optical size within each line, generous line spacing, deliberate horizontal elongations (kashida) on connected words. Every diacritic, shadda and madda must be visible and in its place.
+
+## OBJECT
+
+The single symbolic object is the young shoot in the cracked earth, in the lower third, centred, lit from behind by the low sun, its shadow falling toward the viewer. No second object.
+
+## SOURCE
+
+Directly below the text block, small and quiet: "[سُورَةُ الشَّرْحِ: ٦]" on the dark sky, never over the bright sun.
+
+## COLOR PALETTE
+
+Deep earth brown, cracked clay ochre, warm gold, cream, muted green.
+
+## COMPOSITION
+
+The upper two thirds carry the typography, the lower third the shoot and the cracked earth, generous negative space between them. The typography dominates. The text never passes 62% of the height.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate or add text. Bespoke connected calligraphic letterforms, not ordinary compact font glyphs. No additional letters or words, no English text, no frame or ornament.

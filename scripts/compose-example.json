@@ -1,0 +1,22 @@
+{
+  "background": "/downloads/bg3-book.png",
+  "out": "examples/route-b/03-bukhari-6018.jpg",
+  "size": [1080, 1440],
+  "align": "center",
+  "margin": 96,
+  "top": 70,
+  "gap": 28,
+  "band": [0.03, 0.60],
+  "scrim": null,
+  "shadow": {"blur": 10, "alpha": 0.22, "color": "#3A2A18"},
+  "brand": null,
+  "blocks": [
+    {"font": "amiri", "size": 66, "color": "#6B4A2F", "line_height": 1.5, "gap_after": 26,
+     "lines": ["قَالَ رَسُولُ اللهِ ¤"], "salawat": "amiri.png"},
+    {"font": "amiri-bold", "size": 74, "color": "#43290F", "line_height": 1.8, "fill": 0.85,
+     "lines": ["مَنْ كَانَ يُؤْمِنُ بِاللهِ", "وَالْيَوْمِ الآخِرِ", "فَلْيَقُلْ خَيْرًا", "أَوْ لِيَصْمُتْ"],
+     "highlight": {"line": 2, "words": [1], "bg": "#8E1B1B", "fg": "#F7EFDF"}},
+    {"font": "amiri", "size": 40, "color": "#5A3A1E", "line_height": 1.4, "gap_after": 0,
+     "lines": ["[رَوَاهُ الْبُخَارِيُّ ٦٠١٨]"]}
+  ]
+}

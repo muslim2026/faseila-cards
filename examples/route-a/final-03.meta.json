@@ -1,0 +1,96 @@
+{
+ "card": "final-03.jpg",
+ "route": "A",
+ "rasm": "imlaei",
+ "text_choice": {
+  "chosen_by": "user",
+  "reason": "من نصوص المجموعة التي أقرّها عثمان (البخاري ٦٠١٨).",
+  "user_text": null
+ },
+ "source": {
+  "primary_url": "https://sunnah.com/bukhari:6018",
+  "primary_kind": "sunnah",
+  "primary_quote": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+  "second_url": null,
+  "second_note": null,
+  "fetched_at": "2026-12-28T21:40:00Z"
+ },
+ "text": {
+  "attribution": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+  "lines": [
+   "مَنْ كَانَ يُؤْمِنُ بِاللهِ",
+   "وَالْيَوْمِ الآخِرِ",
+   "فَلْيَقُلْ خَيْرًا",
+   "أَوْ لِيَصْمُتْ"
+  ],
+  "trace": "رَوَاهُ الْبُخَارِيُّ ٦٠١٨",
+  "partial": false
+ },
+ "attempts": 2,
+ "attempt_log": [
+  {
+   "n": 1,
+   "defects": [
+    "آخر سطر نص عند ٦٦.٢٪ من الارتفاع",
+    "عنصران مساندان (قلم وورقة) وقاعدة العنصر الواحد"
+   ],
+   "action": "أُعيد التوليد بجملتي إصلاح: الكتلة تنتهي قبل ٥٨٪، والعنصر كتاب واحد",
+   "file": null
+  },
+  {
+   "n": 2,
+   "defects": [
+    "تباعد الصندوق القرمزي غير متساوٍ على يمين الكلمة"
+   ],
+   "action": "سُلّمت مع تسجيل العيب؛ العيب لا يمس النص ولا النسبة"
+  }
+ ],
+ "checks": {
+  "transcript": "transcripts/final-03.txt",
+  "transcribe_check": "pass",
+  "measure": {
+   "text_bottom_pct": 61.3,
+   "caption_at_390": 17.2,
+   "contrast_min": 17.63,
+   "gap_to_object_pct": 8.4
+  },
+  "compliance": "pass",
+  "trace_fields": "pass",
+  "visual_final_size": "pass",
+  "reads": [
+   "transcripts/final-03.read1.txt",
+   "transcripts/final-03.read2.txt"
+  ],
+  "read_guard": "pass"
+ },
+ "boxes": {
+  "text": [
+   0.1,
+   0.04,
+   0.9,
+   0.635
+  ],
+  "caption": [
+   0.3,
+   0.583,
+   0.7,
+   0.622
+  ],
+  "object_top": 0.72,
+  "object_bottom": 0.99
+ },
+ "trace_check": {
+  "expected_file": "transcripts/source-final-03.trace.txt",
+  "observed_file": "transcripts/final-03.trace.txt",
+  "muwqaf": "no",
+  "verdict": "pass"
+ },
+ "emphasis": {
+  "device": "colour",
+  "field": "dark",
+  "colour": "gold",
+  "accent_contrast": 5.87,
+  "body_contrast": 17.63,
+  "rule": "حقل داكن: ذهبي ≥ ٤.٥ مقيس"
+ }
+}

@@ -1,0 +1,10 @@
+# written_from=image
+# image=examples/route-b/03-bukhari-6018.jpg
+# sha256=e87d52556d9df36cd011b2192d5bbd5d2042b19bf53a353c7087b162b79ddf30
+# read_at=2026-12-28T23:13:00Z
+# rasm=imlaei
+# how=read from 7x crops of the final composed card
+مَنْ كَانَ يُؤْمِنُ بِاللهِ
+وَالْيَوْمِ الآخِرِ
+فَلْيَقُلْ خَيْرًا
+أَوْ لِيَصْمُتْ

@@ -1,0 +1,10 @@
+# written_from=image
+# image=examples/athar/athar-tirmidhi-2646.jpg
+# sha256=6d821e75caaa5b17495fbde5508a6b9d70856f1165acb58f1f2662d75e997009
+# read_at=2026-12-28T22:56:00Z
+# rasm=imlaei
+# how=control case, deliberately wrong
+مَنَ سَلَكَ طَرِيقًا
+يَلْتَمِسُ فِيهِ عِلْمًا
+سَهَّلَ اللَّهُ لَهُ
+طَرِيقًا إِلَى الْجَنَّةِ

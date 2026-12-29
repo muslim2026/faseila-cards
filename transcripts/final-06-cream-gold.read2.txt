@@ -1,0 +1,11 @@
+# written_from=image
+# image=examples/route-a/final-06-cream-gold.jpg
+# sha256=7c0b4d20e1424ca50d4d8894d0caba47c4044d5ffa68f1bd761a92c0cdec618d
+# read_at=2026-12-28T23:29:30Z
+# zoom=7
+# crops=/workspace/d6a.png,/workspace/d6b.png
+# independent=yes
+مَنْ كَانَ يُؤْمِنُ بِاللهِ
+وَالْيَوْمِ الآخِرِ
+فَلْيَقُلْ خَيْرًا
+أَوْ لِيَصْمُتْ

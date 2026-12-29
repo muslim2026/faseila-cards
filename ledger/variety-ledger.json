@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "note": "one entry per accepted card; read before generating, append after acceptance. Entries marked legacy:true predate the ledger and carry only what their meta recorded.",
+  "families_table": "prompts/variety.md",
+  "entries": [
+    {
+      "id": "final-03",
+      "n": 1,
+      "date": "2026-12-28",
+      "family": "بلا عنصر",
+      "element_what": null,
+      "field": "dark",
+      "composition": null,
+      "emphasis_word": null,
+      "ink_colour": "ذهب على متن كريمي",
+      "family_reason": "بطاقة سابقة للسجلّ: حقل داكن خالص بلا جسم (legacy)",
+      "card": "examples/route-a/final-03.jpg",
+      "legacy": true
+    },
+    {
+      "id": "final-06-cream-gold",
+      "n": 2,
+      "date": "2026-12-28",
+      "family": "قلم",
+      "element_what": "قلم ريشة",
+      "field": "light",
+      "composition": null,
+      "emphasis_word": null,
+      "ink_colour": "ذهب على ورق كريمي",
+      "family_reason": "بطاقة سابقة للسجلّ: قلم ريشة على ورق — عائلة القلم (legacy)",
+      "card": "examples/route-a/final-06-cream-gold.jpg",
+      "legacy": true
+    },
+    {
+      "id": "final-08-ayah-2-152",
+      "n": 3,
+      "date": "2026-12-28",
+      "family": "حجر",
+      "element_what": "مسبحة حجرية على أرض مبللة",
+      "field": "dark",
+      "composition": "مركز / عنصر أسفل (bottom)",
+      "emphasis_word": "أَذْكُرْكُمْ",
+      "ink_colour": "ذهب على متن كريمي",
+      "family_reason": "آية الذكر: حصى المسبحة مادة الذكر نفسه، والعائلة لم تُستعمل قبلها في السجلّ",
+      "card": "examples/route-a/final-08-ayah-2-152.jpg",
+      "legacy": true
+    },
+    {
+      "id": "final-09-athar-mawquf-bukhari-127",
+      "n": 4,
+      "date": "2026-12-28",
+      "family": "محبرة",
+      "element_what": "مِحْبَرَة نحاسية قديمة بغطاء",
+      "field": "dark",
+      "composition": "مركز / عنصر أسفل يسار (side-bottom)",
+      "emphasis_word": "يَعْرِفُونَ",
+      "ink_colour": "ذهب على متن كريمي",
+      "family_reason": "الأثر عن عرض العلم والكلام على الناس: المحبرة أداة العلم، ولم تُستعمل في الخمس قبلها، وليست تكرارًا لعائلة القلم",
+      "card": "examples/route-a/final-09-athar-mawquf-bukhari-127.jpg"
+    }
+  ]
+}

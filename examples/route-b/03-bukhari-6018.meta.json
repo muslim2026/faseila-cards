@@ -1,0 +1,96 @@
+{
+ "card": "03-bukhari-6018.jpg",
+ "route": "B",
+ "rasm": "imlaei",
+ "text_choice": {
+  "chosen_by": "user",
+  "reason": "نصّ المجموعة نفسه (البخاري ٦٠١٨) بعد فشل النموذج في هوامش الصندوق ثلاث مرات.",
+  "user_text": null
+ },
+ "source": {
+  "primary_url": "https://sunnah.com/bukhari:6018",
+  "primary_kind": "sunnah",
+  "primary_quote": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+  "second_url": null,
+  "second_note": null,
+  "fetched_at": "2026-12-28T21:40:00Z"
+ },
+ "text": {
+  "attribution": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+  "lines": [
+   "مَنْ كَانَ يُؤْمِنُ بِاللهِ",
+   "وَالْيَوْمِ الآخِرِ",
+   "فَلْيَقُلْ خَيْرًا",
+   "أَوْ لِيَصْمُتْ"
+  ],
+  "trace": "رَوَاهُ الْبُخَارِيُّ ٦٠١٨",
+  "partial": false
+ },
+ "attempts": 3,
+ "attempt_log": [
+  {
+   "n": 1,
+   "defects": [
+    "آخر سطر نص عند ٦٦.٢٪",
+    "عنصران مساندان (قلم وورقة)"
+   ],
+   "action": "أُعيد التوليد: الكتلة أعلى، كتاب واحد"
+  },
+  {
+   "n": 2,
+   "defects": [
+    "هوامش الصندوق: يسار ٢٧px مقابل يمين ١٨px"
+   ],
+   "action": "أُعيد التوليد بجملة هوامش متساوية"
+  },
+  {
+   "n": 3,
+   "defects": [
+    "الهوامش نفسها: يسار ٢٧px مقابل يمين ١٧px"
+   ],
+   "action": "بعد الثالثة لا توليد: انتقل إلى المسار B (compose) وتركيب النص بخط حقيقي"
+  }
+ ],
+ "checks": {
+  "transcript": "transcripts/route-b-03.txt",
+  "transcribe_check": "pass",
+  "measure": {
+   "text_bottom_pct": 54.1,
+   "caption_at_390": 37.2,
+   "contrast_min": 6.63,
+   "gap_to_object_pct": 17.9
+  },
+  "compliance": "pass",
+  "trace_fields": "pass",
+  "visual_final_size": "pass"
+ },
+ "boxes": {
+  "text": [
+   0.14,
+   0.03,
+   0.86,
+   0.565
+  ],
+  "caption": [
+   0.3,
+   0.495,
+   0.7,
+   0.548
+  ],
+  "object_top": 0.72,
+  "object_bottom": 0.99
+ },
+ "trace_check": {
+  "expected_file": "transcripts/source-final-03.trace.txt",
+  "observed_file": "transcripts/final-03.trace.txt",
+  "muwqaf": "no",
+  "verdict": "pass"
+ },
+ "box_check": {
+  "spread_pct": 3.2,
+  "left_vs_right_pct": 0.5,
+  "top_vs_bottom_pct": 1.1,
+  "pass": true
+ },
+ "compose_config": "scripts/compose-example.json"
+}

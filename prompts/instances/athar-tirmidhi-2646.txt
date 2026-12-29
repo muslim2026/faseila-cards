@@ -1,0 +1,57 @@
+# note: attempt 3 (brackets + gold accent on عِلْمًا). Earlier: attempt 2 of 2. Attempt 1 failed two layout criteria (type ended at 66.9% of the
+# height, 2.1% gap to the object). The two repair sentences are folded into COMPOSITION.
+# TEXT-ONLY IMAGE GENERATION — ARABIC QUOTATION POSTER, BRASS LAMP
+
+Create a refined portrait 3:4 Arabic Islamic quotation poster. Text-only generation from this specification, no reference image.
+
+## BACKGROUND
+
+A dark walnut wooden table at night, seen close and slightly from above. One warm pool of light falling on the CENTRE-RIGHT of the frame only, deep shadow in all four corners, fine dust suspended in the light, a faint smoky haze. Coarse grain of old wood, a few hairline cracks. No architecture, no landscape, no letters in the scene. The upper left corner must stay dark.
+
+## TYPOGRAPHY
+
+Near the upper centre, one small attribution line, thin Arabic lettering, muted warm ivory, generously spaced:
+
+"قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+
+Write the salutation as these words, never as the single ligature glyph.
+
+Below it, four large centred lines, in this order, one consistent optical size, wide line spacing:
+
+"مَنْ سَلَكَ طَرِيقًا"
+"يَلْتَمِسُ فِيهِ عِلْمًا"  — the word "عِلْمًا" alone, and no other word on the card, is set in muted antique gold (#c9a24a), one shade warmer and lighter than the ivory of the rest of the line, same weight, same size, same diacritics. It is the card's single colour accent: every other letter on the card stays ivory.
+"سَهَّلَ اللهُ لَهُ"
+"طَرِيقًا إِلَى الْجَنَّةِ"
+
+Amiri-style Naskh with bold display weight: bespoke connected calligraphic strokes, not compact typed glyphs. Deliberate horizontal kashida on connected words so the four lines reach a common measure: kashida only after a letter with a final or medial form, never after ا د ذ ر ز و, never before a hamza, following the previous letter's vowel marks, no slot longer than half the letter height, one slot at most in a word of three letters or fewer. Letter-spacing zero.
+
+Every diacritic, shadda and madda present and resting on its own letter: the sukun on the ر of "طَرِيقًا", the shadda and fatha on the ه of "سَهَّلَ", the hamza under the alif of "إِلَى", the shadda on the ن of "الْجَنَّةِ".
+
+## OBJECT
+
+One brass oil lamp with a small steady flame, in the lower third, centred-left, spout toward the viewer, lit on its rim and held partly in shadow, one third of the width. No second object, no book, no pen, no beads.
+
+## SOURCE
+
+Directly below the text block, on the dark wood and never over the bright pool, one line of small quiet Arabic lettering, the whole line enclosed in two square brackets, an opening bracket at its right end and a closing bracket at its left end, exactly as written here:
+
+"[أَخْرَجَهُ التِّرْمِذِيُّ ٢٦٤٦]"
+
+The two brackets are part of the line: draw them as thin upright square brackets the same height as the letters, in the same colour. Do not drop them, do not turn them into parentheses or ornament.
+At least 36 px tall on a 1080 px wide card.
+
+## COLOR PALETTE
+
+Near-black umber, deep walnut brown, warm amber, muted ivory, dim brass gold.
+
+## COMPOSITION
+
+The upper part carries the typography and the lower third the lamp, generous negative space between them, no crowding. CRITICAL: the whole text block must be compact and high. The lowest line of type, the citation line included, ends by 57% of the image height, and at least 6% of the height stays empty between the bottom of the citation line and the highest point of the lamp (its handle): the lamp begins no earlier than 63% of the height. Nothing touches either side edge.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere. No reserved area for one. No frame, border or ornament.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate or add text. No added letter or word, no English text, no pseudo-script, no numbers other than those given. No distorted hands or fingers.

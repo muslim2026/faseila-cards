@@ -1,0 +1,141 @@
+{
+  "card": "final-08-ayah-2-152.jpg",
+  "route": "A",
+  "rasm": "imlaei",
+  "text_choice": {
+    "chosen_by": "agent",
+    "reason": "بطاقة الآية: الآية كاملة بأربعة أسطر، والتوكيد بالذهب على فعل الجزاء «أَذْكُرْكُمْ»، والتخريج داخل أقواس على حقل داكن.",
+    "user_text": null
+  },
+  "source": {
+    "primary_url": "https://api.quran.com/api/v4/verses/by_key/2:152?fields=text_uthmani",
+    "primary_kind": "quran",
+    "primary_quote": "فَٱذْكُرُونِىٓ أَذْكُرْكُمْ وَٱشْكُرُوا۟ لِى وَلَا تَكْفُرُونِ",
+    "rasm_note": "المصدر بالرسم العثماني؛ البطاقة بالرسم الإملائي: فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ. الحروف واحدة والمقارنة بعد التطبيع.",
+    "verse_complete": true,
+    "trace_rule": "الآية كاملة على البطاقة، فالتخريج بلا «مِنْ»: «[سُورَةُ الْبَقَرَةِ: ١٥٢]». القاعدة في prompts/athar.md: «مِنْ سُورَةِ …» للجزء، و«سُورَةُ …» للآية تامة.",
+    "second_url": null,
+    "fetched_at": "2026-12-28T23:33:46Z"
+  },
+  "isnad": {
+    "chain": null,
+    "rawi": null,
+    "muhaddith": null,
+    "note": "آية قرآنية، لا إسناد لها."
+  },
+  "text": {
+    "attribution": null,
+    "lines": [
+      "فَاذْكُرُونِي",
+      "أَذْكُرْكُمْ",
+      "وَاشْكُرُوا لِي",
+      "وَلَا تَكْفُرُونِ"
+    ],
+    "trace": "[سُورَةُ الْبَقَرَةِ: ١٥٢]",
+    "partial": false
+  },
+  "emphasis": {
+    "device": "colour",
+    "word": "أَذْكُرْكُمْ",
+    "field": "dark",
+    "colour": "gold",
+    "gold_hex": "#d8a63a",
+    "accent_vs_field_median": 12.69,
+    "accent_vs_field_edge": 0.153,
+    "body_vs_field": 3.12,
+    "accent_minus_body_dl": 0.47,
+    "accent_vs_body": 3.12,
+    "threshold": "حقل داكن: ≥ ٤.٥ على أغمق عُشر — median 12.69 يمرّ، والحبر الذهبي أخفّ من المتن بـ 0.47 درجة",
+    "why_this_word": "فعل الجزاء «أَذْكُرْكُمْ» هو معنى الآية: الذكر مقابل الذكر. ليس حرف جر ولا ضميرًا، وهو واحد لا أكثر."
+  },
+  "diversity": {
+    "element_family": "حجر",
+    "element_what": "مسبحة نحاسية على حجر مبلل",
+    "family_reason": "آية الذكر: حصى المسبحة مادة الذكر نفسه، والعائلة لم تُستعمل قبلها في السجلّ",
+    "field": "dark",
+    "composition": "مركز / عنصر أسفل (bottom)",
+    "emphasis_word": "أَذْكُرْكُمْ",
+    "ink_colour": "ذهب على متن كريمي",
+    "ledger_entry": "ledger/variety-ledger.json#final-08-ayah-2-152"
+  },
+  "attempts": 3,
+  "attempt_log": [
+    {
+      "n": 1,
+      "file": "examples/rejected/final-08-ayah-2-152-truncated.jpg",
+      "defects": [
+        "الآية مبتورة: البرومبت يطلب أربعة أسطر والبطاقة أظهرت سطرين فقط (فَاذْكُرُونِي / أَذْكُرْكُمْ)، والتخريج جاء بصيغة الآية التامة",
+        "تعارض القاعدة: نصّ ناقص + تخريج بلا «مِنْ» = خطأ تخريج"
+      ],
+      "action": "أُبعدت إلى examples/rejected/ مع السبب. الإصلاح ليس في التخريج بل في النصّ: البطاقة يجب أن تحمل الآية كاملة، أو يحمل التخريج «مِنْ» إن بقي النصّ جزءًا."
+    },
+    {
+      "n": 2,
+      "file": "/downloads/ayah-2-152-min-sura-br.png",
+      "defects": [
+        "تعديل موضعي أضاف «مِنْ» لكنه رفع المسبحة فصار الفراغ بين التخريج والعنصر ٢.٦٪ (الأرضية ٤٪)"
+      ],
+      "action": "مرفوض: خرق قاعدة الفراغ. أُعيد التوليد من البرومبت كاملًا."
+    },
+    {
+      "n": 3,
+      "file": "/downloads/ayah-2-152-complete-br4.png",
+      "defects": [],
+      "action": "أربعة أسطر كاملة، والتخريج «[سُورَةُ الْبَقَرَةِ: ١٥٢]» بلا «مِنْ» لأن الآية تامة. قُرئت الأسطر الأربعة والتخريج على ٧× (أربعة أقسام للسطر) و١٤× على «نِي»، وسليمة."
+    }
+  ],
+  "boxes": {
+    "text": [
+      0.06,
+      0.12,
+      0.94,
+      0.53
+    ],
+    "caption": [
+      0.3,
+      0.555,
+      0.72,
+      0.592
+    ],
+    "object_top": 0.674,
+    "object_bottom": 0.95,
+    "measure_method": "hand: الحقل داكن وفيه وهج دخان يقرأه --auto-text حبرًا؛ صُنّد الصندوق على شرائط الصفوف (١١.٩–٥٣.٠٪) وارتفاعه ٤١٪ فوق أرضية ٢٥٪"
+  },
+  "checks": {
+    "reads": [
+      "transcripts/final-08-ayah.read1.txt",
+      "transcripts/final-08-ayah.read2.txt"
+    ],
+    "read_guard": "pass",
+    "measure": {
+      "text_top_pct": 11.9,
+      "text_bottom_pct": 53.0,
+      "text_contrast": 16.19,
+      "side_margins": [
+        18.1,
+        18.1
+      ],
+      "caption_at_390": 27.6,
+      "caption_contrast": 11.83,
+      "caption_top_pct": 55.6,
+      "caption_bottom_pct": 59.0,
+      "gap_caption_to_object_pct": 8.4,
+      "text_box_height_pct": 41.0
+    },
+    "accent_check": "pass",
+    "compliance": "pass",
+    "visual_final_size": "pass",
+    "brackets": "present",
+    "selftest": "scripts/selftest.py 8/8"
+  },
+  "supporting_element": {
+    "what": "مسبحة نحاسية بدخان خفيف",
+    "role": "dominant",
+    "height_pct": 27.6,
+    "top_pct": 67.4,
+    "bottom_pct": 95.0,
+    "rule": "عنصر مهيمن واحد في الثلث السفلي خارج عمود النصّ، ولا عنصر مساند ثانٍ",
+    "pass": true
+  },
+  "known_gap": "قياس أعلى العنصر (0.674) من أول ارتفاع حادّ في سطوع الصفوف؛ الدخان يبدأ أعلى (~0.62) وهو ليس عنصرًا. الفجوة 8.4٪ فوق أرضية ٤٪ في الحالين."
+}

@@ -1,0 +1,67 @@
+# TEXT-ONLY IMAGE GENERATION — PRECISE CINEMATIC RECONSTRUCTION
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a sophisticated, cinematic Arabic Islamic quotation poster in portrait 3:4 format.
+
+## BACKGROUND AND ATMOSPHERE
+
+A nearly black midnight background with deep blue and charcoal undertones. Subtly smoky, atmospheric, softly illuminated around the central object. Include extremely fine, scattered dust-like particles, barely visible in the darkness, and a gentle radial illumination fading into almost black corners. The scene should feel contemplative and intimate. Avoid visible scenery, architecture, landscapes, or unrelated objects.
+
+## ARABIC TYPOGRAPHY — UPPER SECTION
+
+Near the upper center, place four large centered lines:
+
+"فَاذْكُرُونِي"
+
+"أَذْكُرْكُمْ"
+
+"وَاشْكُرُوا لِي"
+
+"وَلَا تَكْفُرُونِ"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering. The lettering must have individually shaped connected strokes, not generic typed Arabic. Introduce deliberate horizontal elongations (kashida), extended connecting ligatures, and controlled differences in letter proportions. Do not apply uniform mechanical stretching.
+
+Highlight the word "أَذْكُرْكُمْ" with a subtle warm ivory-gold glow, keeping the other three lines luminous cool white.
+
+Preserve every Arabic letter connection and every diacritic exactly as written: the fatha, damma, kasra, sukun and shadda marks must sit on their own letters. Do not drop the diacritics.
+
+## CENTRAL VISUAL OBJECT — PRAYER BEADS
+
+Place a large realistic three-dimensional brass misbaha (string of prayer beads) in the lower-middle region, resting on dark wet slate. The beads are smooth and blank, with no engraving and no pattern. One bead catches a warm ember glow, and a thin wisp of smoke rises from it.
+
+The beads must be the brightest visual element in the lower half, with realistic warm illumination reflected on the wet stone. The object must not look cartoonish.
+
+## SOURCE
+
+Place the exact source citation below the main quotation and above the beads:
+
+"[سُورَةُ الْبَقَرَةِ: ١٥٢]"
+
+No «مِنْ» here: the four lines above are the verse complete (2:152 ends at «وَلَا تَكْفُرُونِ»), and the rule in prompts/athar.md is that a complete verse takes «سُورَةُ …» with no «مِنْ», while a partial verse takes «مِنْ سُورَةِ …». Do not truncate the four lines and do not add «مِنْ».
+
+Use small refined pale-sand Arabic lettering, centered.
+
+
+## COLOR PALETTE
+
+Near-black charcoal, midnight blue, silver-gray, cool ivory, and restrained warm amber gold.
+
+## COMPOSITION
+
+The upper half is reserved for typography. The prayer beads occupy the lower central area. Preserve generous negative space and avoid crowding. The typography must remain the dominant element, while the beads supply a single quiet visual metaphor.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate, or add text. Create bespoke Arabic calligraphic letterforms with deliberate kashida extensions. Do not reduce the typography to ordinary compact font glyphs. No additional decorations, frames, borders, or watermarks.
+
+## CORRECTIONS FROM THE PREVIOUS ATTEMPT
+
+This is a corrected regeneration. The previous attempt had two defects; fix both:
+
+1. All three lines must share one consistent optical size. The previous attempt made each line a different height; every line must read as the same size.
+2. Introduce deliberate horizontal kashida elongations on connected words so each line reaches a common measure. The previous attempt had none and the lines ended raggedly.

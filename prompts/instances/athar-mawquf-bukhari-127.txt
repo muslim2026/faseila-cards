@@ -1,0 +1,58 @@
+# TEXT-ONLY IMAGE GENERATION — ARABIC QUOTATION POSTER, MAWQUF ATHAR (sayings of a Companion)
+# Source read live: https://sunnah.com/bukhari:127 — «وَقَالَ عَلِيٌّ حَدِّثُوا النَّاسَ، بِمَا يَعْرِفُونَ، أَتُحِبُّونَ أَنْ يُكَذَّبَ، اللَّهُ وَرَسُولُهُ؟»
+# Formula: mawquf, complete text → «رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا» (prompts/athar.md, precedence 1)
+
+Create a refined portrait 3:4 Arabic Islamic quotation poster. Text-only generation from this specification, no reference image.
+
+## BACKGROUND
+
+A deep green-teal plastered wall at night, seen close and slightly from above. One warm pool of light falling on the CENTRE-RIGHT of the frame only, deep shadow in all four corners, fine dust suspended in the light, a faint smoky haze. Coarse troweled plaster, a few hairline cracks, a faint bloom of damp. No architecture, no landscape, no letters in the scene. The upper left corner must stay dark.
+
+## TYPOGRAPHY
+
+Near the upper centre, one small attribution line, thin Arabic lettering, muted warm ivory, generously spaced:
+
+"قَالَ عَلِيُّ بْنُ أَبِي طَالِبٍ"
+
+Below it, two large centred lines, one consistent optical size, wide line spacing:
+
+"حَدِّثُوا النَّاسَ بِمَا يَعْرِفُونَ"
+"أَتُحِبُّونَ أَنْ يُكَذَّبَ اللهُ وَرَسُولُهُ؟"
+
+The single word "يَعْرِفُونَ" alone, and no other word on the card, is set in muted antique gold (#c9a24a), one shade warmer and lighter than the ivory of the rest of the line, same weight, same size, same diacritics. It is the card's single colour accent: every other letter on the card stays ivory.
+
+Amiri-style Naskh with bold display weight: bespoke connected calligraphic strokes, not compact typed glyphs. Deliberate horizontal kashida on connected words so the two lines reach a common measure: kashida only after a letter with a final or medial form, never after ا د ذ ر ز و, never before a hamza, following the previous letter's vowel marks, no slot longer than half the letter height, one slot at most in a word of three letters or fewer. Letter-spacing zero.
+
+Every diacritic, shadda and madda present and resting on its own letter: the shadda and kasra on the د of "حَدِّثُوا", the shadda and fatha on the ن of "النَّاسَ" — and the alif of "النَّاسَ" carries NOTHING above it, no hamza, no madda, no mark at all —, the shadda and fatha on the ذ of "يُكَذَّبَ", the damma on the ه of "رَسُولُهُ", and at the end of the second line a normal Arabic question mark (؟) after "رَسُولُهُ". In the citation line the name is "الْبُخَارِيُّ": damma and shadda on its last ي, never a kasra.
+
+## NO EXTRA MARKS
+
+No hamza and no detached mark anywhere except the hamzas that belong to the words written above — and no hamza above the alif of "النَّاسَ", whose alif is bare. Nothing floats in the empty background above any letter: no isolated hamza shape, no stray dot, no tick, no speck. Every mark that appears belongs to a letter directly beneath it.
+
+## OBJECT
+
+One small antique brass inkwell, lidded, its rim catching the light, in the lower third, centred-left, held partly in shadow, about a quarter of the width. No second object, no pen, no book, no lamp, no beads.
+
+## SOURCE
+
+Directly below the text block, on the dark wall and never over the bright pool, one line of small quiet Arabic lettering, the whole line enclosed in two square brackets, an opening bracket at its right end and a closing bracket at its left end, exactly as written here:
+
+"[رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا]"
+
+The two brackets are part of the line: draw them as thin upright square brackets the same height as the letters, in the same colour. Do not drop them, do not turn them into parentheses or ornament. At least 36 px tall on a 1080 px wide card.
+
+## COLOR PALETTE
+
+Deep green-teal, near-black shadow, warm amber, muted ivory, dim brass gold.
+
+## COMPOSITION
+
+The upper part carries the typography and the lower third the inkwell, generous negative space between them, no crowding. CRITICAL: the whole text block must be compact and high. The lowest line of type, the citation line included, ends by 57% of the image height, and at least 6% of the height stays empty between the bottom of the citation line and the highest point of the inkwell: the inkwell begins no earlier than 63% of the height. Nothing touches either side edge.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere. No reserved area for one. No frame, border or ornament.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate or add text. No added letter or word, no English text, no pseudo-script, no numbers other than those given. No distorted hands or fingers.

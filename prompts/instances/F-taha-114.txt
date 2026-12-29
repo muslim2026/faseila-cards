@@ -1,0 +1,43 @@
+# TEXT-ONLY IMAGE GENERATION — MINIMALIST ARABIC EDITORIAL DESIGN
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a refined portrait 3:4 Arabic Islamic quotation poster with a warm study aesthetic.
+
+## BACKGROUND
+
+A dark wooden desk at night, one brass lamp casting a warm pool of light from the left, an open book lying flat in the light with its page edge glowing, soft shadow falling away to the right, faint dust in the beam. Deep shadow in the upper area.
+
+## TYPOGRAPHY
+
+In the upper area, create one large centred line:
+
+"وَقُل رَّبِّ زِدْنِي عِلْمًا"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering, cream on the dark background. Generous kashida on connected words so the line reaches a wide measure. Every diacritic, shadda and madda visible and in place.
+
+## OBJECT
+
+The single symbolic object is the open book under the lamp, in the lower third, angled, its page edge catching the light. No pen, no second object.
+
+## SOURCE
+
+# note: the card quotes the last part of 20:114 only, so the citation carries «مِنْ».
+
+Directly below the text block, small and quiet: "[مِنْ سُورَةِ طه: ١١٤]" on the dark field, clear of the lamp glow.
+
+## COLOR PALETTE
+
+Deep walnut brown, warm amber, cream, brass, near-black shadow.
+
+## COMPOSITION
+
+The upper half carries the typography, the lower third the book and lamp, generous negative space between. The typography dominates. The text never passes 62% of the height.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate or add text. Bespoke connected calligraphic letterforms, not ordinary compact font glyphs. No additional letters or words, no English text, no frame or ornament.

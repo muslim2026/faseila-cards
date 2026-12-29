@@ -1,0 +1,67 @@
+# note: the delivered card used the glyph; the rule is now the spelled-out salutation
+# TEXT-ONLY IMAGE GENERATION — SOFT DUSK STILL LIFE
+
+Generate the artwork entirely from the written specifications below. No reference image is supplied, and the result must not depend on an uploaded image.
+
+Create a sophisticated, cinematic Arabic Islamic quotation poster in portrait 3:4 format.
+
+## BACKGROUND AND ATMOSPHERE
+
+A smooth dusk sky filling the upper half of the frame: a soft gradient from pale warm gray at the top to deep sage-olive near a very low horizon, with faint haze and no cloud structure, no hills detail, no trees in the distance. The upper half is deliberately empty and calm: a clean area reserved for typography. Warm low light from the left.
+
+## ARABIC TYPOGRAPHY — UPPER SECTION
+
+Near the upper center, place this attribution:
+
+"قَالَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ"
+
+Use elegant thin Arabic lettering in warm sand, medium-small size, generous spacing.
+
+Below it, create three large centered lines:
+
+"الْمُسْلِمُ مَنْ سَلِمَ"
+
+"الْمُسْلِمُونَ"
+
+"مِنْ لِسَانِهِ وَيَدِهِ"
+
+Use beautiful expressive Arabic calligraphy, combining refined traditional Naskh characteristics with bold display lettering. The lettering must have individually shaped connected strokes, not generic typed Arabic. Introduce deliberate horizontal elongations (kashida), extended connecting ligatures, and controlled differences in letter proportions. Do not apply uniform mechanical stretching.
+
+Highlight the word "سَلِمَ" with a subtle warm gold tone, keeping the rest luminous ivory.
+
+Preserve every Arabic letter connection and every diacritic exactly as written: the sukun, fatha, damma, kasra and shadda marks must sit on their own letters. Do not drop the diacritics.
+
+## CENTRAL VISUAL OBJECT — BIRD AT STILL WATER
+
+At the bottom of the frame, place a small handmade clay bird perched on the rim of a shallow stone bowl filled with still water, with soft reflections and faint mist. The bird is calm and still. The object is the single metaphor: harmlessness, a creature that is safe to approach.
+
+## SOURCE
+
+Place the exact source citation below the three lines and above the bird:
+
+"[رَوَاهُ الْبُخَارِيُّ ١٠]"
+
+Use small refined pale-sand Arabic lettering, centered.
+
+
+## COLOR PALETTE
+
+Sage olive, warm sand, pale warm gray, ivory, deep olive-brown.
+
+## COMPOSITION
+
+The upper half is reserved for typography. The bird and bowl occupy the lower third. Generous negative space, no crowding. The typography is dominant; the bird supplies the single metaphor.
+
+## NO MARKS
+
+No logo, monogram, brand mark, signature or watermark anywhere in the image. No empty reserved area for one.
+
+## STRICT TEXT RULE
+
+Render every Arabic phrase exactly as specified, in the order given. Do not translate, paraphrase, omit, duplicate, or add text. Create bespoke Arabic calligraphic letterforms with deliberate kashida extensions. Do not reduce the typography to ordinary compact font glyphs. No additional decorations, frames, borders, or watermarks.
+
+## CORRECTIONS FROM THE PREVIOUS ATTEMPT
+
+This is a corrected regeneration. The previous attempt had one defect:
+
+1. The source citation "[رَوَاهُ الْبُخَارِيُّ ١٠]" was placed over the bright horizon and became unreadable. Place it on the darker upper sky above the horizon line, with clear space between it and the last line of the verse.

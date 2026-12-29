@@ -1,0 +1,9 @@
+# written_from=image
+# image=examples/route-a/final-08-ayah-2-152.jpg
+# sha256=f302fb98ac87edbb1d7eafed6beab4a761013d63cd245289105efc329e1be1ef
+# read_at=2026-12-28T23:33:40Z
+# zoom=7
+# crops=/workspace/b7_l1_a.png,/workspace/b7_l1_b.png,/workspace/b7_l2_a.png,/workspace/b7_l2_b.png,/workspace/b7_c.png
+# independent=yes
+فَاذْكُرُونِي
+أَذْكُرْكُمْ
