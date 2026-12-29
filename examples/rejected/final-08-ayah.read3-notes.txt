@@ -1,6 +1,6 @@
 READ — final-08-ayah-2-152.jpg (br4 regeneration)
 method: crops at 7x across four horizontal slices per line, plus 10x and 14x on «نِي» and on the citation.
-image: /downloads/ayah-2-152-complete-br4.png (1086x1448) -> 1080x1440
+image: examples/attempts/ayah-2-152-complete-br4.jpg (1086x1448) -> 1080x1440
 
 line 1  فَاذْكُرُونِي
   ف  fatha            ✓

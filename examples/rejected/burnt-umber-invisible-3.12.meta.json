@@ -1,97 +1,97 @@
 {
- "card": "final-05-umber.jpg",
- "route": "A",
- "rasm": "imlaei",
- "text_choice": {
-  "chosen_by": "user",
-  "reason": "نصّ المجموعة (البخاري ٦٠١٨) ببطاقة توكيد على حقل فاتح بعد قرار «اللون دالة في الحقل».",
-  "user_text": null
- },
- "source": {
-  "primary_url": "https://sunnah.com/bukhari:6018",
-  "primary_kind": "sunnah",
-  "primary_quote": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
-  "second_url": null,
-  "second_note": null,
-  "fetched_at": "2026-12-28T21:40:00Z"
- },
- "text": {
-  "attribution": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
-  "lines": [
-   "مَنْ كَانَ يُؤْمِنُ بِاللهِ",
-   "وَالْيَوْمِ الآخِرِ",
-   "فَلْيَقُلْ خَيْرًا",
-   "أَوْ لِيَصْمُتْ"
-  ],
-  "trace": "رَوَاهُ الْبُخَارِيُّ ٦٠١٨",
-  "partial": false
- },
- "attempts": 2,
- "attempt_log": [
-  {
-   "n": 1,
-   "defects": [
-    "تباين النص الأساسي ٢.٤٧ (أفتح من ٣.٠) لأن التوكيد طُلب أفتح للتمييز"
-   ],
-   "action": "أُعيد التوليد: نص أساسي بنّي أوسط أغمق، والتوكيد أُمبر محروق"
+  "card": "examples/rejected/burnt-umber-invisible-3.12.jpg",
+  "route": "A",
+  "rasm": "imlaei",
+  "text_choice": {
+    "chosen_by": "user",
+    "reason": "نصّ المجموعة (البخاري ٦٠١٨) ببطاقة توكيد على حقل فاتح بعد قرار «اللون دالة في الحقل».",
+    "user_text": null
   },
-  {
-   "n": 2,
-   "defects": [],
-   "action": "سُلّمت"
+  "source": {
+    "primary_url": "https://sunnah.com/bukhari:6018",
+    "primary_kind": "sunnah",
+    "primary_quote": "مَنْ كَانَ يُؤْمِنُ بِاللهِ وَالْيَوْمِ الآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+    "second_url": null,
+    "second_note": null,
+    "fetched_at": "2026-12-28T21:40:00Z"
+  },
+  "text": {
+    "attribution": "قَالَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+    "lines": [
+      "مَنْ كَانَ يُؤْمِنُ بِاللهِ",
+      "وَالْيَوْمِ الآخِرِ",
+      "فَلْيَقُلْ خَيْرًا",
+      "أَوْ لِيَصْمُتْ"
+    ],
+    "trace": "رَوَاهُ الْبُخَارِيُّ ٦٠١٨",
+    "partial": false
+  },
+  "attempts": 2,
+  "attempt_log": [
+    {
+      "n": 1,
+      "defects": [
+        "تباين النص الأساسي ٢.٤٧ (أفتح من ٣.٠) لأن التوكيد طُلب أفتح للتمييز"
+      ],
+      "action": "أُعيد التوليد: نص أساسي بنّي أوسط أغمق، والتوكيد أُمبر محروق"
+    },
+    {
+      "n": 2,
+      "defects": [],
+      "action": "سُلّمت"
+    }
+  ],
+  "checks": {
+    "reads": [
+      "transcripts/final-05-umber.read1.txt",
+      "transcripts/final-05-umber.read2.txt"
+    ],
+    "read_guard": "pass",
+    "measure": {
+      "text_bottom_pct": 59.4,
+      "caption_at_390": 23.3,
+      "contrast_min": 3.12,
+      "gap_to_object_pct": 12.6
+    },
+    "compliance": "pass",
+    "trace_fields": "pass",
+    "visual_final_size": "pass"
+  },
+  "boxes": {
+    "text": [
+      0.1,
+      0.04,
+      0.9,
+      0.62
+    ],
+    "caption": [
+      0.32,
+      0.545,
+      0.68,
+      0.595
+    ],
+    "object_top": 0.72,
+    "object_bottom": 0.99
+  },
+  "trace_check": {
+    "expected_file": "transcripts/source-final-05-umber.txt",
+    "observed_file": null,
+    "muwqaf": "no",
+    "verdict": "not run",
+    "note": "لا سطر تخريج مقروء على هذه البطاقة بالشكل الذي يُفحص؛ التخريج مطبوع بلا أقواس ولم يُقرأ في التفريغ"
+  },
+  "emphasis": {
+    "device": "colour",
+    "field": "light",
+    "colour": "deep burnt umber",
+    "accent_contrast": 6.72,
+    "body_contrast": 3.12,
+    "rule": "حقل فاتح: لا ذهب؛ بنّي محروق ≥ ٤.٥، والحد الأدنى ٣.٠ مسجّل"
+  },
+  "rejected": {
+    "reason": "التوكيد غير مرئي رغم مرور التباين",
+    "detail": "«خَيْرًا» بلون بنّي محروق على نص بنّي: الفرق بين التوكيد والحبر ٠.٠٧ فقط، فالبطاقة تُقرأ نصًّا واحدًا متساويًا. مرّ برقم ٦.٧٢ ولم يعمل بصريًا.",
+    "rejected_at": "2026-12-28T23:24:00Z",
+    "superseded_by": "القاعدة الجديدة: الذهب في الحقلين، والعتبة دالة في الحجم"
   }
- ],
- "checks": {
-  "reads": [
-   "transcripts/final-05-umber.read1.txt",
-   "transcripts/final-05-umber.read2.txt"
-  ],
-  "read_guard": "pass",
-  "measure": {
-   "text_bottom_pct": 59.4,
-   "caption_at_390": 23.3,
-   "contrast_min": 3.12,
-   "gap_to_object_pct": 12.6
-  },
-  "compliance": "pass",
-  "trace_fields": "pass",
-  "visual_final_size": "pass"
- },
- "boxes": {
-  "text": [
-   0.1,
-   0.04,
-   0.9,
-   0.62
-  ],
-  "caption": [
-   0.32,
-   0.545,
-   0.68,
-   0.595
-  ],
-  "object_top": 0.72,
-  "object_bottom": 0.99
- },
- "trace_check": {
-  "expected_file": "transcripts/source-final-05-umber.txt",
-  "observed_file": null,
-  "muwqaf": "no",
-  "verdict": "not run",
-  "note": "لا سطر تخريج مقروء على هذه البطاقة بالشكل الذي يُفحص؛ التخريج مطبوع بلا أقواس ولم يُقرأ في التفريغ"
- },
- "emphasis": {
-  "device": "colour",
-  "field": "light",
-  "colour": "deep burnt umber",
-  "accent_contrast": 6.72,
-  "body_contrast": 3.12,
-  "rule": "حقل فاتح: لا ذهب؛ بنّي محروق ≥ ٤.٥، والحد الأدنى ٣.٠ مسجّل"
- },
- "rejected": {
-  "reason": "التوكيد غير مرئي رغم مرور التباين",
-  "detail": "«خَيْرًا» بلون بنّي محروق على نص بنّي: الفرق بين التوكيد والحبر ٠.٠٧ فقط، فالبطاقة تُقرأ نصًّا واحدًا متساويًا. مرّ برقم ٦.٧٢ ولم يعمل بصريًا.",
-  "rejected_at": "2026-12-28T23:24:00Z",
-  "superseded_by": "القاعدة الجديدة: الذهب في الحقلين، والعتبة دالة في الحجم"
- }
 }

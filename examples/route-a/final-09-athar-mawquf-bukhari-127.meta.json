@@ -35,14 +35,25 @@
     "word": "يَعْرِفُونَ",
     "field": "dark",
     "colour": "gold",
-    "gold_hex": "#c9992f",
-    "accent_vs_field_median": 9.17,
-    "accent_vs_field_edge": 3.81,
+    "gold_hex": "#e1ab55",
+    "accent_vs_field_median": 9.38,
+    "accent_vs_field_edge": 3.95,
     "body_vs_field": 2.53,
-    "accent_minus_body_dl": 0.354,
+    "accent_minus_body_dl": 0.368,
     "accent_vs_body": 3.44,
     "threshold": "حقل داكن: الذهب ≥ ٤.٥ (accent_check: median 9.17 يمرّ، edge 3.81 تحت الحدّ لكن الحبر الذهبي أخفّ من حبر المتن بـ 0.354 درجة، فالتوكيد يُرى ولا يذوب في المتن)",
-    "why_this_word": "«يَعْرِفُونَ» هو محور الأثر: العرض إنما يكون بما يعرفه المخاطب. فعلٌ تامّ لا حرف ولا ضمير، وكلمة واحدة فقط: «بِمَا» حرف جرّ سابق لا يُلوَّن."
+    "why_this_word": "«يَعْرِفُونَ» هو محور الأثر: العرض إنما يكون بما يعرفه المخاطب. فعلٌ تامّ لا حرف ولا ضمير، وكلمة واحدة فقط: «بِمَا» حرف جرّ سابق لا يُلوَّن.",
+    "field_lum": 0.005,
+    "room_bound_lum": 0.055,
+    "accent_check_verdict": "pass",
+    "gold_hex_source": "accent_check.py --json (اللون المقيس، لا نظري)",
+    "body_median_lum": 0.522,
+    "box": [
+      0.06,
+      0.23,
+      0.5,
+      0.34
+    ]
   },
   "diversity": {
     "element_family": "محبرة",
@@ -58,7 +69,7 @@
   "attempt_log": [
     {
       "n": 1,
-      "file": "/downloads/athar-mawquf-bukhari-127.png",
+      "file": "examples/attempts/athar-mawquf-bukhari-127.jpg",
       "defects": [
         "همزة زائدة منفصلة فوق ألف «النَّاسَ» — سببها شرط خاطئ في برومبتي أنا (طلبت همزة على ياء «النَّاسَ» وهي لا تحمل همزة أصلًا)",
         "علامة صغيرة في كلمة «الْبُخَارِيُّ» في سطر التخريج"
@@ -67,7 +78,7 @@
     },
     {
       "n": 2,
-      "file": "/downloads/athar-mawquf-bukhari-127-br2.png",
+      "file": "examples/attempts/athar-mawquf-bukhari-127-br2.jpg",
       "defects": [],
       "action": "قُرئت البطاقة على ٨× كلمةً كلمةً: الإسناد، السطران، التخريج — سليمة. ألف «النَّاسَ» عارية، وعلامة الاستفهام مرسومة، والأقواس موجودة. هذه هي المنسوخة المسلَّمة."
     }

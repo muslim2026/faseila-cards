@@ -3,7 +3,7 @@
 # sha256=7c0b4d20e1424ca50d4d8894d0caba47c4044d5ffa68f1bd761a92c0cdec618d
 # read_at=2026-12-28T23:29:00Z
 # zoom=7
-# crops=/workspace/c0.png,/workspace/c1.png,/workspace/c3.png,/workspace/c4.png,/workspace/c5.png,/workspace/c6.png
+# crops=transcripts/crops/c0.jpg,transcripts/crops/c1.jpg,transcripts/crops/c3.jpg,transcripts/crops/c4.jpg,transcripts/crops/c5.jpg,transcripts/crops/c6.jpg
 # independent=yes
 مَنْ كَانَ يُؤْمِنُ بِاللهِ
 وَالْيَوْمِ الآخِرِ

@@ -3,7 +3,7 @@
 # sha256=f97e554839aca4aa869e6eb5141bbfbc0aa56f5f63c3a0c09693726b09481128
 # read_at=2026-12-29T00:17:00Z
 # zoom=7
-# crops=/workspace/s8_l12R.png,/workspace/s8_l12L.png,/workspace/s8_l34R.png,/workspace/s8_l34L.png,/workspace/r8_nun.png
+# crops=transcripts/crops/s8_l12R.jpg,transcripts/crops/s8_l12L.jpg,transcripts/crops/s8_l34R.jpg,transcripts/crops/s8_l34L.jpg,transcripts/crops/r8_nun.jpg
 # rasm=imlaei
 # independent=yes
 فَاذْكُرُونِي

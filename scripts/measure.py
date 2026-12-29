@@ -201,6 +201,15 @@ def main():
                     help="find the text block by removing the photograph (shadow-safe), then measure it")
     ap.add_argument("--json", action="store_true")
     a = ap.parse_args()
+
+    def die(msg, code):
+        """one exit path for every early stop, so --json never prints nothing."""
+        if a.json:
+            print(json.dumps({"file": a.image, "error": msg}, ensure_ascii=False, indent=1))
+        else:
+            print(msg)
+        raise SystemExit(code)
+
     im = Image.open(a.image).convert("RGB")
     W, H = im.size
     px = im.load()
@@ -210,8 +219,9 @@ def main():
     if a.auto_text and not a.text_box:
         found = auto_text_box(im, W, H, tuple(a.band))
         if not found:
-            print("--auto-text found no text block in the band %s" % (a.band,))
-            raise SystemExit(1)
+            die("--auto-text found no text block in the band %s. Mark the boxes by hand, keep the "
+                "text box at least 25%% of the height, and record boxes.measure_method: hand with "
+                "the reason in meta.json." % (a.band,), 1)
         box, nlines, capbox = found
         a.text_box = ",".join("%.4f" % v for v in box)
         res["auto_text_box"] = [round(v, 4) for v in box]
@@ -222,14 +232,24 @@ def main():
         print("auto text box (photograph removed): x %.1f%%..%.1f%%  y %.1f%%..%.1f%%  (%d line bands)"
               % (100 * box[0], 100 * box[2], 100 * box[1], 100 * box[3], nlines))
         print("         the box follows the type, not the field: a shadow across the paper no longer counts as ink.")
-    if not a.text_box and not a.caption_box and not a.auto:
-        print("nothing marked. Pass --text-box and/or --caption-box (fractions of the card), or --auto.")
-        raise SystemExit(2)
+    if not a.text_box and not a.caption_box:
+        if a.auto:
+            res["auto_lines"] = auto_lines(px, W, H, a.band, k)
+            res["auto_warning"] = "heuristic: texture and bright edges read as lines; not an acceptance number"
+            if not a.json:
+                print("auto lines (heuristic, NOT an acceptance number):")
+                for l in res["auto_lines"]:
+                    print("  %5.1f%%  ink %4d px  font ~%4d px  %5.1f px at 390"
+                          % (l["y_pct"], l["ink_height_px"], l["font_px"], l["at_390"]))
+            die("--auto alone is a quick look, not an acceptance number: mark --text-box and/or "
+                "--caption-box, or use --auto-text, and read the numbers from that.", 2)
+        die("nothing marked. Pass --text-box and/or --caption-box (fractions of the card), or --auto-text.", 2)
     ok = True
     if a.text_box:
         t = measure_box(px, W, H, box_of(a.text_box, W, H), k)
         if not t:
-            print("no ink inside the text box"); raise SystemExit(1)
+            die("no ink inside the text box: the box is off the type, or the tolerance cannot separate "
+                "the ink from its background. Re-mark it from the row bands.", 1)
         res["text"] = t
         res["checks"]["text_below_62"] = t["y_bottom_pct"] <= 62.0
         res["checks"]["side_margin_ge_6"] = min(t["x_from_pct"], 100 - t["x_to_pct"]) >= 6.0
@@ -248,10 +268,13 @@ def main():
         res["text_box_height_pct"] = round(100 * _bh, 1)
         res["checks"]["text_box_height_ge_25"] = _bh >= 0.25
         if _bh < 0.25:
-            print("WARNING: the text box is %.1f%% of the height. On a photographic field a box smaller"
-                  % (100 * _bh))
-            print("         than the text block reports the box, not the card. Mark the whole block,")
-            print("         or let --auto-text find it with the photograph removed.")
+            if not a.json:
+                print("text box height: %.1f%%  FAIL (>= 25%%)" % (100 * _bh))
+                print("         On a photographic field a box smaller than the text block reports the box,")
+                print("         not the card. Mark the whole block, or let --auto-text find it with the")
+                print("         photograph removed.")
+        elif not a.json:
+            print("text box height: %.1f%%  ok (>= 25%%)" % (100 * _bh))
         res["box_ink_touches_edge"] = not (
             t["x_from_pct"] > px_(bx[0], W) + e and t["x_to_pct"] < px_(bx[2], W) - e
             and t["y_top_pct"] > px_(bx[1], H) + ey and t["y_bottom_pct"] < px_(bx[3], H) - ey)
@@ -267,12 +290,13 @@ def main():
     if a.caption_box:
         c = measure_box(px, W, H, box_of(a.caption_box, W, H), k)
         if not c:
-            print("no ink inside the caption box"); raise SystemExit(1)
+            die("no ink inside the caption box: mark the citation line alone, from its own top to "
+                "its own bottom.", 1)
         res["caption"] = c
         res["checks"]["caption_at_390_ge_13"] = c["at_390"] >= 13.0
         # a caption box that reaches into the line above doubles the measured height
         res["caption_suspicious"] = c["ink_height_px"] > 0.10 * H
-        if res["caption_suspicious"]:
+        if res["caption_suspicious"] and not a.json:
             print("WARNING: the caption box measured %d px of ink (%.1f%% of the height). A citation"
                   % (c["ink_height_px"], 100.0 * c["ink_height_px"] / H))
             print("         line is a tenth of that. The box is swallowing the line above or below:")
@@ -282,6 +306,7 @@ def main():
         res["auto_lines"] = auto_lines(px, W, H, a.band, k)
         res["auto_warning"] = "heuristic: texture and bright edges read as lines; not an acceptance number"
     res["pass"] = all(res["checks"].values()) if res["checks"] else False
+    res["failed"] = [k for k, v in res["checks"].items() if not v]
     if a.json:
         print(json.dumps(res, ensure_ascii=False, indent=1)); raise SystemExit(0 if res["pass"] else 1)
     print("%s  %dx%d" % (a.image, W, H))
@@ -310,6 +335,10 @@ def main():
         for l in res["auto_lines"]:
             print("  %5.1f%%  ink %4d px  font ~%4d px  %5.1f px at 390"
                   % (l["y_pct"], l["ink_height_px"], l["font_px"], l["at_390"]))
+    if not res["pass"]:
+        # every failure is named: a run that prints ok on each line and then FAIL is a bug,
+        # not a result. The keys here are the same ones --json carries.
+        print("FAILED CHECKS: %s" % ", ".join(res["failed"]))
     print("PASS" if res["pass"] else "FAIL")
     raise SystemExit(0 if res["pass"] else 1)
 

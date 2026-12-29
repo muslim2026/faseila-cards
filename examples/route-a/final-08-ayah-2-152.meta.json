@@ -39,14 +39,25 @@
     "word": "أَذْكُرْكُمْ",
     "field": "dark",
     "colour": "gold",
-    "gold_hex": "#d8a63a",
-    "accent_vs_field_median": 12.69,
-    "accent_vs_field_edge": 0.153,
+    "gold_hex": "#f0cc94",
+    "accent_vs_field_median": 12.67,
+    "accent_vs_field_edge": 4.45,
     "body_vs_field": 3.12,
-    "accent_minus_body_dl": 0.47,
+    "accent_minus_body_dl": 0.465,
     "accent_vs_body": 3.12,
     "threshold": "حقل داكن: ≥ ٤.٥ على أغمق عُشر — median 12.69 يمرّ، والحبر الذهبي أخفّ من المتن بـ 0.47 درجة",
-    "why_this_word": "فعل الجزاء «أَذْكُرْكُمْ» هو معنى الآية: الذكر مقابل الذكر. ليس حرف جر ولا ضميرًا، وهو واحد لا أكثر."
+    "why_this_word": "فعل الجزاء «أَذْكُرْكُمْ» هو معنى الآية: الذكر مقابل الذكر. ليس حرف جر ولا ضميرًا، وهو واحد لا أكثر.",
+    "field_lum": 0.005,
+    "room_bound_lum": 0.087,
+    "accent_check_verdict": "pass",
+    "gold_hex_source": "accent_check.py --json (اللون المقيس، لا نظري)",
+    "body_median_lum": 0.666,
+    "box": [
+      0.06,
+      0.23,
+      0.5,
+      0.332
+    ]
   },
   "diversity": {
     "element_family": "حجر",
@@ -71,7 +82,7 @@
     },
     {
       "n": 2,
-      "file": "/downloads/ayah-2-152-min-sura-br.png",
+      "file": "examples/attempts/ayah-2-152-min-sura-br.jpg",
       "defects": [
         "تعديل موضعي أضاف «مِنْ» لكنه رفع المسبحة فصار الفراغ بين التخريج والعنصر ٢.٦٪ (الأرضية ٤٪)"
       ],
@@ -79,7 +90,7 @@
     },
     {
       "n": 3,
-      "file": "/downloads/ayah-2-152-complete-br4.png",
+      "file": "examples/attempts/ayah-2-152-complete-br4.jpg",
       "defects": [],
       "action": "أربعة أسطر كاملة، والتخريج «[سُورَةُ الْبَقَرَةِ: ١٥٢]» بلا «مِنْ» لأن الآية تامة. قُرئت الأسطر الأربعة والتخريج على ٧× (أربعة أقسام للسطر) و١٤× على «نِي»، وسليمة."
     }

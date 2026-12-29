@@ -1,6 +1,6 @@
 # Skill Benchmark: faseila-cards
 
-**Model**: image generation through the account's image generator in its strongest mode; grading by the skill-creator eval loop
+**Model**: image generation, 3:4, high-quality mode; grading by the eval loop in this folder
 **Date**: 2026-12-28T22:38:07Z
 **Evals**: 0, 1, 2, 3, 4, 5 (3 runs each per configuration)
 

@@ -47,4 +47,4 @@
 
 ## تكوين نموذجي
 
-`scripts/compose-example.json` — بطاقة البخاري ٦٠١٨ بالمسار B، مع صندوق تظليل، وهي التي أنتجت `examples/route-b/03-bukhari-6018.jpg`.
+`scripts/compose-example.json` — بطاقة البخاري ٦٠١٨ بالمسار B، مع صندوق تظليل، وهي التي أنتجت `examples/route-b/03-bukhari-6018.jpg` — الصورة موجودة هناك، ونصّها معطوب بمُصيّر Pillow كما في `examples/invalid-route-b-broken-shaper/`، فتُقرأ لمخطط التكوين لا مثالًا للنصّ.

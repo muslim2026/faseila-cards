@@ -1,9 +1,9 @@
 # written_from=image
-# image=examples/route-a/final-05-umber.jpg
+# image=examples/rejected/burnt-umber-invisible-3.12.jpg
 # sha256=a9c8fb09711539d2b45050cf56eeaeb0e2f9deee8a333af91f183705a238d400
 # read_at=2026-12-28T23:23:00Z
 # zoom=7
-# crops=/workspace/r1b.png,/workspace/r1d.png,/workspace/r1e.png
+# crops=transcripts/crops/r1b.jpg,transcripts/crops/r1d.jpg,transcripts/crops/r1e.jpg
 # independent=yes
 مَنْ كَانَ يُؤْمِنُ بِاللهِ
 وَالْيَوْمِ الآخِرِ

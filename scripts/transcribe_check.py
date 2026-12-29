@@ -10,7 +10,7 @@ passed. This one refuses to run on a text that was not read off the card.
   2. The transcript file is a provenance header, then the body:
 
         # written_from=image
-        # image=/workspace/cards/card-03.jpg
+        # image=cards/card-03.jpg
         # sha256=<64 hex chars of that image>
         # read_at=2026-12-28T22:40:00Z
         # rasm=imlaei

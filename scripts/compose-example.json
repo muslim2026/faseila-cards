@@ -1,5 +1,5 @@
 {
-  "background": "/downloads/bg3-book.png",
+  "background": "examples/attempts/bg3-book.jpg",
   "out": "examples/route-b/03-bukhari-6018.jpg",
   "size": [1080, 1440],
   "align": "center",

@@ -4,8 +4,13 @@
 The citation is what the model gets wrong most often, and it used to have no automated
 check at all: it was read by eye. This compares two things that must match exactly.
 
-  python3 trace_check.py --expected "رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا" \
-                         --observed-file transcripts/<card>.trace.txt
+  # the normal call: the expected citation lives in meta.json under text.trace
+  python3 trace_check.py --expected-meta examples/route-a/<card>.meta.json \
+                         --observed-file transcripts/<card>.trace.txt --muwqaf yes
+
+  # or pass both citations as text
+  python3 trace_check.py --expected "[رَوَاهُ الْبُخَارِيُّ ١٢٧]" \
+                         --observed "[رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا]"
 
 Checks:
   numbers   every digit run, Arabic-Indic folded to ASCII: ٦٠١٨ == 6018.
@@ -24,12 +29,22 @@ WHAT IS READ, AND WHAT IS NOT (this used to be the bug):
   what to add. A missing body is a broken file, not a wrong citation, and must never read
   as a failure of the card.
 
+  WHERE THE EXPECTED CITATION COMES FROM — this used to be a dead end. `--expected-file`
+  pointed at a source file, and a source file is the hadith or the verse: it has no citation
+  line, so the check compared a citation against a whole text and failed. The expected side is
+  now read from the card's own record, in this order:
+    --expected-meta <card>.meta.json   -> text.trace        (the normal call)
+    --expected "<citation>"            -> inline
+    --expected-file <file>             -> the body's citation, and REFUSED with exit 2 when
+                                          the body holds no bracketed citation and looks like
+                                          a whole text, with a message saying where to get it.
+
 Exit 0 = pass, 1 = the citation is wrong, 2 = the file is not valid evidence.
 """
 import argparse, sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)) or ".")
 from verify_text import letters
-from readfile import require_body, citation
+from readfile import require_body, citation, CITATION
 
 # whole words only. Stripping these as substrings ate letters out of book names
 # («مسلم» became «سلم»); a token that is exactly a formula word is dropped, nothing else.
@@ -67,6 +82,18 @@ def book_tokens(s):
         out.append(t)
     return out
 
+def from_meta(path):
+    """the expected citation as recorded in the card's meta.json."""
+    import json
+    with open(path, encoding="utf-8") as fh:
+        d = json.load(fh)
+    trace = (d.get("text") or {}).get("trace")
+    if not trace:
+        sys.stderr.write("%s has no text.trace: the card's record must hold the citation it printed.\n" % path)
+        sys.exit(2)
+    return trace, "meta.json text.trace"
+
+
 def side(text, path, role, hint):
     """the citation text of one side, header stripped. inline text has no header."""
     if text is not None:
@@ -78,12 +105,26 @@ def side(text, path, role, hint):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--expected"); ap.add_argument("--expected-file")
+    ap.add_argument("--expected-meta", help="card meta.json; the expected citation is read from text.trace")
     ap.add_argument("--observed"); ap.add_argument("--observed-file")
     ap.add_argument("--muwqaf", choices=["yes", "no"], default=None,
                     help="is the text a Companion's saying (mawqaf)?")
     a = ap.parse_args()
-    exp, how_e = side(a.expected, a.expected_file, "expected trace file",
-                      "the citation line of the source record, e.g. [رَوَاهُ الْبُخَارِيُّ ١٢٧]")
+    if a.expected_meta:
+        exp, how_e = from_meta(a.expected_meta)
+    else:
+        exp, how_e = side(a.expected, a.expected_file, "expected trace file",
+                          "the citation line of the source record, e.g. [رَوَاهُ الْبُخَارِيُّ ١٢٧]. "
+                          "A source file is the text, not the citation: use --expected-meta "
+                          "<card>.meta.json, or pass --expected \"<citation>\"")
+        # a source body is a whole text, not a citation: refuse it instead of comparing
+        # a citation against a hadith and calling the card wrong
+        if not CITATION.search(exp) and len(exp.split()) > 6:
+            sys.stderr.write("this expected file holds a text, not a citation: %s\n" % a.expected_file)
+            sys.stderr.write("  a source file has no citation line. The citation is in the card's record:\n")
+            sys.stderr.write("    --expected-meta examples/route-a/<card>.meta.json\n")
+            sys.stderr.write("  or pass it inline: --expected \"[رَوَاهُ الْبُخَارِيُّ ١٢٧]\"\n")
+            sys.exit(2)
     obs, how_o = side(a.observed, a.observed_file, "observed trace file",
                       "the citation line you read off the card, inside its brackets, "
                       "e.g. [رَوَاهُ الْبُخَارِيُّ ١٢٧ مَوْقُوفًا]")

@@ -27,6 +27,22 @@ The cases, and why each one exists:
   G  read_guard  two reads that are both copies of the source, with no independent=yes and
                  no crops, must be refused (exit 2). This is where copying is caught now
                  that the single read no longer polices it.
+  H  trace       --expected-meta reads the citation from meta.json text.trace and passes.
+  I  trace       --expected-file on a source body (a whole text, no citation line) must be
+                 refused with exit 2 and say where to get the citation — not compared and
+                 not reported as a wrong card.
+  J  measure     a text box under 25% of the height must name the failing check in the text
+                 output and carry it in --json: no run prints ok everywhere and then FAIL.
+  K  measure     --json with nothing marked must still print a JSON object (with the error),
+                 never nothing.
+  L  accent      a muted light field — light, but its body ink leaves no room for an accent
+                 that is both 3.0 from the field and 0.10 from the ink — must fail with the
+                 remedy named, not with a bare number.
+  M  accent      the shipped dark card must pass and report its gold_hex, so meta can carry
+                 a colour the tool actually measured.
+  N  links       every path named anywhere in the package must exist, and no absolute local
+                 path may appear: the packaging defect that shipped images at paths the docs
+                 did not name.
   H  read_guard  two identical reads that DO declare independent=yes with crop paths are
                  accepted: the declaration is the reader's assertion of two real passes.
 """
@@ -123,6 +139,80 @@ def main():
                           "--read1", t("ctrl-4-copied-vocalized.txt"),
                           "--read2", t("ctrl-4-copied-vocalized.txt")], 2, "copying",
          "copying is caught by the two-read guard")
+
+    # H — the citation from meta.json
+    case("H trace via meta", [s("trace_check.py"),
+                              "--expected-meta", "examples/route-a/final-09-athar-mawquf-bukhari-127.meta.json",
+                              "--observed-file", t("final-09-mawquf.trace.txt"),
+                              "--muwqaf", "yes"], 0, "meta.json text.trace",
+         "the citation lives in the card's record, not in the source file")
+
+    # I — a source body is not a citation
+    case("I trace source file", [s("trace_check.py"),
+                                 "--expected-file", t("source-athar-tirmidhi-2646.txt"),
+                                 "--observed-file", t("athar-tirmidhi-2646.trace.txt")], 2,
+         "holds a text, not a citation",
+         "a source file has no citation line; refuse it, do not fail the card")
+
+    # J — a box under 25% names its failure in both outputs
+    small = [s("measure.py"), "examples/route-a/final-08-ayah-2-152.jpg",
+             "--text-box", "0.20,0.15,0.80,0.30"]
+    case("J measure small box", small, 1, "FAILED CHECKS: text_box_height_ge_25",
+         "the text verdict names what failed")
+    okJ, code, out = run(small + ["--json"], 1)
+    jf = None
+    try:
+        import json as _j
+        jf = _j.loads(out[out.index("{"):])
+    except Exception:
+        pass
+    okJ = okJ and jf is not None and jf.get("failed") == ["text_box_height_ge_25"]
+    CASES.append(("J measure json failed", okJ, code, 1,
+                  "--json carries the same failing key", str(jf and jf.get("failed"))))
+
+    # K — --json with nothing marked still prints a JSON object
+    okK, codeK, outK = run([s("measure.py"), "examples/route-a/final-08-ayah-2-152.jpg", "--json"], 2)
+    try:
+        import json as _j
+        jk = _j.loads(outK[outK.index("{"):])
+    except Exception:
+        jk = None
+    CASES.append(("K measure json empty", okK and bool(jk and jk.get("error")), codeK, 2,
+                  "--json never prints nothing", str(jk and jk.get("error"))[:60]))
+
+    # L — a muted light field
+    from PIL import Image as _I
+    muted = os.path.join(tmp, "muted-light.png")
+    im = _I.new("RGB", (1080, 1440), (196, 196, 196))   # field lum ~0.55
+    d = im.load()
+    for y in range(300, 500):                            # body ink, lum ~0.12
+        for x in range(200, 880):
+            d[x, y] = (97, 97, 97)
+    for y in range(560, 700):                            # accent, lum ~0.15
+        for x in range(300, 700):
+            d[x, y] = (108, 108, 108)
+    im.save(muted)
+    case("L accent muted field", [s("accent_check.py"), muted,
+                                  "--accent-box", "0.28,0.39,0.65,0.49",
+                                  "--text-box", "0.18,0.20,0.82,0.35"], 1, "لا يتّسع لتوكيد لوني",
+         "the muted light field is named, with the remedy")
+
+    # M — the shipped dark card passes and reports its colour
+    okM, codeM, outM = run([s("accent_check.py"),
+                            "examples/route-a/final-08-ayah-2-152.jpg",
+                            "--accent-box", "0.06,0.230,0.50,0.332",
+                            "--text-box", "0.06,0.12,0.94,0.53", "--json"], 0)
+    try:
+        import json as _j
+        jm = _j.loads(outM[outM.index("{"):])
+    except Exception:
+        jm = None
+    CASES.append(("M accent gold_hex", okM and bool(jm and jm.get("gold_hex")), codeM, 0,
+                  "the tool reports the colour meta records", str(jm and jm.get("gold_hex"))))
+
+    # N — every reference resolves
+    case("N links", [s("linkcheck.py")], 0, "0 missing",
+         "every named path exists, and no absolute local path")
 
     width = max(len(c[0]) for c in CASES)
     bad = 0

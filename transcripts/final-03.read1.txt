@@ -4,7 +4,7 @@
 # read_at=2026-12-28T23:11:00Z
 # rasm=imlaei
 # zoom=7
-# crops=/workspace/L0.png,/workspace/L2.png,/workspace/L3.png,/workspace/L4.png,/workspace/L5.png
+# crops=transcripts/crops/L0.jpg,transcripts/crops/L2.jpg,transcripts/crops/L3.jpg,transcripts/crops/L4.jpg,transcripts/crops/L5.jpg
 # independent=yes
 مَنْ كَانَ يُؤْمِنُ بِاللهِ
 وَالْيَوْمِ الآخِرِ

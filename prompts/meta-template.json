@@ -55,7 +55,18 @@
   "compliance": "pass",
   "trace_fields": "pass",
   "visual_final_size": "pass",
-  "accent_check": "pass | fail"
+  "accent_check": {
+   "verdict": "pass | fail",
+   "field": "dark | light — من قياس field_lum لا من إعلان",
+   "field_lum": null,
+   "gold_hex": "<من مخرجات accent_check.py --json>",
+   "accent_vs_field_median": null,
+   "accent_vs_field_edge": null,
+   "body_median_lum": null,
+   "accent_minus_body_dl": null,
+   "room_bound_lum": null,
+   "note": "تُملأ من accent_check.py --json كما هي؛ لا يُكتب الحكم بيد. وgold_hex هنا هو اللون المقيس لا لون نظري."
+  }
  },
  "boxes": {
   "text": [
@@ -74,22 +85,25 @@
   "object_bottom": 0.92
  },
  "trace_check": {
-  "expected_file": "transcripts/source-athar-tirmidhi-2646.trace.txt",
-  "observed_file": "transcripts/athar-tirmidhi-2646.trace.txt",
-  "muwqaf": "no",
-  "verdict": "pass"
+  "expected": "<نفس text.trace>",
+  "expected_from": "meta.json text.trace",
+  "observed_file": "transcripts/<card>.trace.txt",
+  "muwqaf": "yes | no",
+  "verdict": "pass | fail",
+  "command": "python3 scripts/trace_check.py --expected-meta <card>.meta.json --observed-file transcripts/<card>.trace.txt --muwqaf <yes|no>",
+  "note": "لا يُمرَّر ملف المصدر إلى --expected-file: ملف المصدر نصٌّ لا سطر تخريج، والأداة ترفضه بالرمز ٢"
  },
  "emphasis": {
   "device": "colour",
   "word": "<الكلمة المؤكَّدة>",
   "field": "dark | light",
   "colour": "gold",
-  "gold_hex": "<#c9a227 على حقل داكن / #8a6a1f على حقل فاتح>",
+  "gold_hex": "<من accent_check.py --json: اللون المقيس، مثل #e1ab55>",
   "accent_vs_field_edge": null,
   "accent_vs_field_median": null,
   "body_vs_field": null,
   "accent_minus_body_dl": null,
-  "threshold": "حقل داكن: ٤.٥ · حقل فاتح: ٣.٠ على أغمق عُشر · والفرق عن حبر النص ≥ ٠.١٠",
+  "threshold": "حقل داكن: ٤.٥ على الوسط · حقل فاتح: ٣.٠ على أغمق عُشر · وفرق عن وسط حبر النص ≥ ٠.١٠ · وإن تعذّر الجمع فالحقل فاتح معتم: تُنقل الحقل أو يُبدَّل الجهاز",
   "note": "العتبة دالة في الحجم لا في اللون. accent_check.py يملأ هذه الأرقام."
  },
  "primary_kind": "sunnah | dorar | quran | shams | islamweb",

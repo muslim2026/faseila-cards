@@ -14,7 +14,7 @@ tool does is make the reading discipline mechanical instead of hopeful:
     and copying is what `transcribe_check.py` was silently rewarding.
 
   python3 read_guard.py --image card.jpg --source src.txt \
-      --read1 transcripts/card.read1.txt --read2 transcripts/card.read2.txt [--partial-vocalization]
+      --read1 transcripts/<card>.read1.txt --read2 transcripts/<card>.read2.txt [--partial-vocalization]
 
 Each read file:
     # written_from=image
@@ -22,7 +22,7 @@ Each read file:
     # sha256=...
     # read_at=2026-12-28T23:30:00Z
     # zoom=7
-    # crops=/downloads/x7-attr.png,/downloads/x7-khayran.png
+    # crops=x7-attr.png,x7-khayran.png
     # independent=yes
     <the text you read>
 
